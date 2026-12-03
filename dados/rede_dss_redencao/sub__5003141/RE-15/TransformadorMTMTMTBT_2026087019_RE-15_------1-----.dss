@@ -1,0 +1,135 @@
+New "Transformer.TRF_1018849932A" phases=3 windings=2 buses=["6086042.1.2.3" "6086092.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1018849932A_R" phases=1 bus1=6086092.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018849939A" phases=3 windings=2 buses=["6085623.1.2.3" "6086052.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1018849939A_R" phases=1 bus1=6086052.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018850057A" phases=3 windings=2 buses=["6086100.1.2.3" "6086164.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1018850057A_R" phases=1 bus1=6086164.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1016994956A" phases=3 windings=2 buses=["5758316.1.2.3" "6238320-BT.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[300 300] %loadloss=0.000000 %noloadloss=0.000000
+New "Reactor.TRF_1016994956A_R" phases=1 bus1=6238320-BT.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002442033A" phases=3 windings=2 buses=["738140.1.2.3" "1696520.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002442033A_R" phases=1 bus1=1696520.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018849662A" phases=3 windings=2 buses=["6085902.1.2.3" "6190788.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1018849662A_R" phases=1 bus1=6190788.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018850054A" phases=3 windings=2 buses=["6086243.1.2.3" "6086104.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1018850054A_R" phases=1 bus1=6086104.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018850055A" phases=3 windings=2 buses=["6086245.1.2.3" "6086148.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1018850055A_R" phases=1 bus1=6086148.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018850056A" phases=3 windings=2 buses=["6086099.1.2.3" "6086158.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1018850056A_R" phases=1 bus1=6086158.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018849573A" phases=3 windings=2 buses=["6101072.1.2.3" "6085876.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1018849573A_R" phases=1 bus1=6085876.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1018849606A" phases=3 windings=2 buses=["6085875.1.2.3" "6086021.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1018849606A_R" phases=1 bus1=6086021.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002449466A" phases=3 windings=2 buses=["304611.1.2.3" "1490986.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002449466A_R" phases=1 bus1=1490986.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002449470A" phases=3 windings=2 buses=["737991.1.2.3" "1235309.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002449470A_R" phases=1 bus1=1235309.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002449471A" phases=3 windings=2 buses=["301124.1.2.3" "1532010.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002449471A_R" phases=1 bus1=1532010.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002449472A" phases=3 windings=2 buses=["738578.1.2.3" "1382262.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002449472A_R" phases=1 bus1=1382262.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002451691A" phases=3 windings=2 buses=["737986.1.2.3" "1408687.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002451691A_R" phases=1 bus1=1408687.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002451692A" phases=3 windings=2 buses=["304013.1.2.3" "1371540.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002451692A_R" phases=1 bus1=1371540.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002457608A" phases=3 windings=2 buses=["6239112.1.2.3" "6374938-BT.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[225 225] %loadloss=0.000000 %noloadloss=0.000000
+New "Reactor.TRF_1002457608A_R" phases=1 bus1=6374938-BT.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002457617A" phases=3 windings=2 buses=["300880.1.2.3" "1542121.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002457617A_R" phases=1 bus1=1542121.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002457618A" phases=3 windings=2 buses=["301728.1.2.3" "1344913.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=0.893333 %noloadloss=0.226667
+New "Reactor.TRF_1002457618A_R" phases=1 bus1=1344913.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002457607A" phases=3 windings=2 buses=["304212.1.2.3" "2996912.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[30 30] %loadloss=1.666667 %noloadloss=0.433333
+New "Reactor.TRF_1002457607A_R" phases=1 bus1=2996912.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002432959A" phases=3 windings=2 buses=["741058.1.2.3" "1705466.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002432959A_R" phases=1 bus1=1705466.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002432964A" phases=3 windings=2 buses=["301282.1.2.3" "1343607.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002432964A_R" phases=1 bus1=1343607.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002423248A" phases=3 windings=2 buses=["301132.1.2.3" "1308520.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[225 225] %loadloss=1.060000 %noloadloss=0.248889
+New "Reactor.TRF_1002423248A_R" phases=1 bus1=1308520.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002433999A" phases=3 windings=2 buses=["741057.1.2.3" "1298275.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002433999A_R" phases=1 bus1=1298275.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002422631A" phases=3 windings=2 buses=["304210.1.2.3" "1310224.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002422631A_R" phases=1 bus1=1310224.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002444301A" phases=3 windings=2 buses=["737997.1.2.3" "1213741.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002444301A_R" phases=1 bus1=1213741.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002480280A" phases=3 windings=2 buses=["774148.1.2.3" "1389075.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002480280A_R" phases=1 bus1=1389075.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002480281A" phases=3 windings=2 buses=["301735.1.2.3" "1491547.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002480281A_R" phases=1 bus1=1491547.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002480282A" phases=3 windings=2 buses=["300730.1.2.3" "1524944.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[45 45] %loadloss=1.522222 %noloadloss=0.377778
+New "Reactor.TRF_1002480282A_R" phases=1 bus1=1524944.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002480283A" phases=3 windings=2 buses=["737580.1.2.3" "1498767.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002480283A_R" phases=1 bus1=1498767.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002480284A" phases=3 windings=2 buses=["740460.1.2.3" "1667972.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002480284A_R" phases=1 bus1=1667972.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002482949A" phases=3 windings=2 buses=["737579.1.2.3" "1784507.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.520000 %noloadloss=0.340000
+New "Reactor.TRF_1002482949A_R" phases=1 bus1=1784507.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002482725A" phases=3 windings=2 buses=["304203.1.2.3" "1516338.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002482725A_R" phases=1 bus1=1516338.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002482726A" phases=3 windings=2 buses=["301734.1.2.3" "1403937.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002482726A_R" phases=1 bus1=1403937.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002491899A" phases=3 windings=2 buses=["300727.1.2.3" "1345736.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002491899A_R" phases=1 bus1=1345736.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002491975A" phases=3 windings=2 buses=["740862.1.2.3" "1628507.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002491975A_R" phases=1 bus1=1628507.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002487518A" phases=3 windings=2 buses=["6320067.1.2.3" "6320068-BT.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[1000 1000] %loadloss=0.000000 %noloadloss=0.000000
+New "Reactor.TRF_1002487518A_R" phases=1 bus1=6320068-BT.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002497484A" phases=3 windings=2 buses=["740876.1.2.3" "1728209.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002497484A_R" phases=1 bus1=1728209.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002494368A" phases=3 windings=2 buses=["303801.1.2.3" "1340782.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002494368A_R" phases=1 bus1=1340782.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002494369A" phases=3 windings=2 buses=["740873.1.2.3" "1337709.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002494369A_R" phases=1 bus1=1337709.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002494370A" phases=3 windings=2 buses=["301136.1.2.3" "1352310.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002494370A_R" phases=1 bus1=1352310.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002494371A" phases=3 windings=2 buses=["301731.1.2.3" "1395257.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[75 75] %loadloss=1.340000 %noloadloss=0.340000
+New "Reactor.TRF_1002494371A_R" phases=1 bus1=1395257.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002493874A" phases=3 windings=2 buses=["737995.1.2.3" "1541170.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[112.5 112.5] %loadloss=1.217778 %noloadloss=0.297778
+New "Reactor.TRF_1002493874A_R" phases=1 bus1=1541170.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002488019A" phases=3 windings=2 buses=["300882.1.2.3" "1259909.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=1.126667 %noloadloss=0.280000
+New "Reactor.TRF_1002488019A_R" phases=1 bus1=1259909.4 R=15 X=0 basefreq=60
+

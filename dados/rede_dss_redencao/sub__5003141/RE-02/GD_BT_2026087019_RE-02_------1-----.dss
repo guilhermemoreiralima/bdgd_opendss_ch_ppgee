@@ -1,0 +1,103 @@
+New "LoadShape.default_pv_daily_bt" npts=24 interval=1 
+~ mult = [0 0 0 0 0 0 0.1 0.2 0.3 0.5 0.8 0.9 1.0 1.0 0.99 0.9 0.7 0.4 0.1 0 0 0 0 0] 
+
+New "generator.GD.AM.001.214.468" phases=3 bus1=3619760.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.0789 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.223.624" phases=3 bus1=3638389.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.906.829" phases=3 bus1=3666533.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.1637 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.871.916" phases=1 bus1=3661630.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.1409 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.589.807" phases=3 bus1=3666168.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.1049 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.344.404" phases=3 bus1=3766796.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.336.776" phases=3 bus1=3815483.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=8.2238 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.948.372" phases=3 bus1=3291642.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.6138 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.480.134" phases=3 bus1=6162607.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.305.028" phases=3 bus1=3667248.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=15.0808 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.672.546" phases=3 bus1=3817506.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=10.0702 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.794.606" phases=3 bus1=3624007.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=27.8618 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.751.491" phases=3 bus1=3292982.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.1949 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.355.171" phases=3 bus1=6146494.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.5126 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.112.820" phases=1 bus1=6154281.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.046 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.359.112" phases=1 bus1=3652985.3.1.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.231 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.777.342" phases=1 bus1=3387527.3.1.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.7039 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.359.007" phases=1 bus1=3291643.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.604 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.945.309" phases=3 bus1=3267313.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.927.166" phases=1 bus1=3643091.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.6533 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.489.855" phases=3 bus1=3292825.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=20.0635 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.206.465" phases=1 bus1=3190935.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=6.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.637.003" phases=3 bus1=6104385.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.5583 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.967.309" phases=3 bus1=3669250.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.659.105" phases=1 bus1=3615589.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.4454 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.552.120" phases=1 bus1=3754697.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.8528 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.003.044.041" phases=3 bus1=3191082.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.359.037" phases=1 bus1=3191098.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.6106 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.003.006.534" phases=3 bus1=3292807.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=8.381 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.416.026" phases=1 bus1=3291651.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.1311 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.983.513" phases=3 bus1=6152943.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.1637 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.101.171" phases=3 bus1=5846274.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=16.8781 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.276.858" phases=1 bus1=3169897.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.8397 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.095.870" phases=3 bus1=3662746.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.8073 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.859.519" phases=1 bus1=3585570.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.3408 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.613.594" phases=1 bus1=3607678.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.7808 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.646.973" phases=1 bus1=3191505.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.0379 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.115.594" phases=1 bus1=3604415.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.2521 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.944.979" phases=1 bus1=3793068.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.3915 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.357.721" phases=3 bus1=5819877.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.2326 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.003.044.652" phases=1 bus1=1249025.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.204.135" phases=3 bus1=3266087.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.519.228" phases=1 bus1=3170708.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=5.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.941.250" phases=3 bus1=3275462.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.1426 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.000.939.110" phases=3 bus1=3275463.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.5698 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.003.040.742" phases=1 bus1=3170713.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=1.5911 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.123.278" phases=3 bus1=5877134.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=6.0 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.001.971.120" phases=3 bus1=3275979.1.2.3.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.5814 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.286.583" phases=1 bus1=6447096.1.2.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=0.8741 daily=default_pv_daily_bt 
+
+New "generator.GD.AM.002.989.334" phases=1 bus1=3750583.3.1.4 basefreq=60 conn=Delta kv=0.22 pf=0.92 kw=2.0347 daily=default_pv_daily_bt 
+

@@ -1,0 +1,2 @@
+New "Load.MT_1019499888_M1" bus1="280217.1.2.3.4" phases=3 conn=Delta model=2 kv=13.800000000 kw = 121.641263 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo2_DO"  
+New "Load.MT_1019499888_M2" bus1="280217.1.2.3.4" phases=3 conn=Delta model=3 kv=13.800000000 kw = 121.641263 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo2_DO" 

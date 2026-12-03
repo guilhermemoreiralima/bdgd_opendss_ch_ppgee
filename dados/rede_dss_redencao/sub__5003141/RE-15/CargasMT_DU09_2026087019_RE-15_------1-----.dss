@@ -1,0 +1,6 @@
+New "Load.MT_1019268760_M1" bus1="5758316.1.2.3.4" phases=3 conn=Delta model=2 kv=13.800000000 kw = 48.0462875 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo1_DU"  
+New "Load.MT_1019268760_M2" bus1="5758316.1.2.3.4" phases=3 conn=Delta model=3 kv=13.800000000 kw = 48.0462875 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo1_DU" 
+New "Load.MT_1019502094_M1" bus1="6320067.1.2.3.4" phases=3 conn=Delta model=2 kv=13.800000000 kw = 21.752152 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo3_DU"  
+New "Load.MT_1019502094_M2" bus1="6320067.1.2.3.4" phases=3 conn=Delta model=3 kv=13.800000000 kw = 21.752152 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo3_DU" 
+New "Load.MT_1019500308_M1" bus1="6239112.1.2.3.4" phases=3 conn=Delta model=2 kv=13.800000000 kw = 7.4178335 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo1_DU"  
+New "Load.MT_1019500308_M2" bus1="6239112.1.2.3.4" phases=3 conn=Delta model=3 kv=13.800000000 kw = 7.4178335 pf=0.92 status=variable vmaxpu=1.5 vminpu=0.5 daily="MT-Tipo1_DU" 

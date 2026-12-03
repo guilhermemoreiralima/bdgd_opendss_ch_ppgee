@@ -1,0 +1,6 @@
+New "Transformer.TRF_1002450925A" phases=3 windings=2 buses=["717068.1.2.3" "2731274-BT.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[150 150] %loadloss=0.000000 %noloadloss=0.000000
+New "Reactor.TRF_1002450925A_R" phases=1 bus1=2731274-BT.4 R=15 X=0 basefreq=60
+
+New "Transformer.TRF_1002421662A" phases=3 windings=2 buses=["720427.1.2.3" "BT_205749955.1.2.3.4"] conns=[Delta Wye] kvs=[13.8 0.22]  kvas=[500 500] %loadloss=0.000000 %noloadloss=0.000000
+New "Reactor.TRF_1002421662A_R" phases=1 bus1=BT_205749955.4 R=15 X=0 basefreq=60
+

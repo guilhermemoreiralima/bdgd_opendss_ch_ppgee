@@ -1,0 +1,9 @@
+New "Transformer.REG_RT00195A" phases=3 windings=2 buses=["6099306.1.2.3" "6099305.1.2.3"] conns=[Delta Delta ] kvs=[13.8 13.8] kvas=[333 333] xhl=3.25 %loadloss=0.3483483483483483 %noloadloss=0.15615615615615616
+New "Regcontrol.REG_RT00195A" transformer="REG_RT00195A" winding=2 vreg=100.0 band=2 ptratio=138.0 
+
+New "Transformer.REG_RT00197A" phases=3 windings=2 buses=["6099299.1.2.3" "6099297.1.2.3"] conns=[Delta Delta ] kvs=[13.8 13.8] kvas=[333 333] xhl=3.25 %loadloss=0.3483483483483483 %noloadloss=0.15615615615615616
+New "Regcontrol.REG_RT00197A" transformer="REG_RT00197A" winding=2 vreg=100.0 band=2 ptratio=138.0 
+
+New "Transformer.REG_RT00193A" phases=3 windings=2 buses=["6099296.1.2.3" "6099295.1.2.3"] conns=[Delta Delta ] kvs=[13.8 13.8] kvas=[333 333] xhl=3.25 %loadloss=0.3483483483483483 %noloadloss=0.15615615615615616
+New "Regcontrol.REG_RT00193A" transformer="REG_RT00193A" winding=2 vreg=100.0 band=2 ptratio=138.0 
+

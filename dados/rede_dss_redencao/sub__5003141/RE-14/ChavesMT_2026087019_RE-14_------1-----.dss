@@ -1,0 +1,10 @@
+New "Line.CMT_REDJ2-32" phases=3 bus1="6363674.1.2.3" bus2="2O48WC4EY5LUFRL70HXK.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDJ2-33" phases=3 bus1="6363677.1.2.3" bus2="1JLHWAPKHF-L58X6F0HM.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDJ2-14" phases=3 bus1="5732545.1.2.3" bus2="410927.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDJ2-21" phases=3 bus1="4Q77G6GEX0YS-7RLITF-.1.2.3" bus2="2CX0PY57L-7LSE46KVNZ.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDJ2-22" phases=3 bus1="MT2_REDJ2-22.1.2.3" bus2="2CX0PY57L-7LSE46KVNZ.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDJ2-23" phases=3 bus1="MT2_REDJ2-23.1.2.3" bus2="2CX0PY57L-7LSE46KVNZ.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDB2-01" phases=3 bus1="4Q77G6GEX0YS-7RLITF-.1.2.3" bus2="0PRHU-BK08G5BXSYRLR8.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDB2-02" phases=3 bus1="4Q77G6GEX0YS-7RLITF-.1.2.3" bus2="2O48WC4EY5LUFRL70HXK.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_REDJ2-31" phases=3 bus1="0PRHU-BK08G5BXSYRLR8.1.2.3" bus2="6286861.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
+New "Line.CMT_1019461263" phases=3 bus1="1JLHWAPKHF-L58X6F0HM.1.2.3" bus2="6329404.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
