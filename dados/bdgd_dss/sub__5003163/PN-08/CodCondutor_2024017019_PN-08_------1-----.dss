@@ -1,0 +1,1260 @@
+New "Linecode.LT_18_1" nphases=1 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_18_2" nphases=2 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_18_3" nphases=3 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_18_4" nphases=4 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+
+New "Linecode.LT_2_1" nphases=1 basefreq=60 r1=0.1380 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_2_2" nphases=2 basefreq=60 r1=0.1380 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_2_3" nphases=3 basefreq=60 r1=0.1380 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_2_4" nphases=4 basefreq=60 r1=0.1380 x1=3.5600 units=km normamps=520.00
+
+New "Linecode.LT_22_1" nphases=1 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_22_2" nphases=2 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_22_3" nphases=3 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_22_4" nphases=4 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=520.00
+
+New "Linecode.LT_28_1" nphases=1 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=810.00
+New "Linecode.LT_28_2" nphases=2 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=810.00
+New "Linecode.LT_28_3" nphases=3 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=810.00
+New "Linecode.LT_28_4" nphases=4 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=810.00
+
+New "Linecode.LT_3_1" nphases=1 basefreq=60 r1=0.2450 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_3_2" nphases=2 basefreq=60 r1=0.2450 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_3_3" nphases=3 basefreq=60 r1=0.2450 x1=3.5600 units=km normamps=520.00
+New "Linecode.LT_3_4" nphases=4 basefreq=60 r1=0.2450 x1=3.5600 units=km normamps=520.00
+
+New "Linecode.LT_477_3_1" nphases=1 basefreq=60 r1=0.1380 x1=0.4000 units=km normamps=503.00
+New "Linecode.LT_477_3_2" nphases=2 basefreq=60 r1=0.1380 x1=0.4000 units=km normamps=503.00
+New "Linecode.LT_477_3_3" nphases=3 basefreq=60 r1=0.1380 x1=0.4000 units=km normamps=503.00
+New "Linecode.LT_477_3_4" nphases=4 basefreq=60 r1=0.1380 x1=0.4000 units=km normamps=503.00
+
+New "Linecode.LT_900_1" nphases=1 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=1670.00
+New "Linecode.LT_900_2" nphases=2 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=1670.00
+New "Linecode.LT_900_3" nphases=3 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=1670.00
+New "Linecode.LT_900_4" nphases=4 basefreq=60 r1=0.1190 x1=3.5600 units=km normamps=1670.00
+
+New "Linecode.RS_06_1C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_06_1C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_06_1C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_06_1C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-04-2_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-04-2_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-04-2_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-04-2_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-10-1_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-10-1_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-10-1_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-10-1_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-10-2_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-10-2_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-10-2_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-10-2_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-10-3_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=53.00
+New "Linecode.RS_1-10-3_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=53.00
+New "Linecode.RS_1-10-3_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=53.00
+New "Linecode.RS_1-10-3_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=53.00
+
+New "Linecode.RS_1-120-2_1" nphases=1 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-120-2_2" nphases=2 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-120-2_3" nphases=3 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-120-2_4" nphases=4 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-120_3_1" nphases=1 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+New "Linecode.RS_1-120_3_2" nphases=2 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+New "Linecode.RS_1-120_3_3" nphases=3 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+New "Linecode.RS_1-120_3_4" nphases=4 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+
+New "Linecode.RS_1-16-1_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-16-1_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-16-1_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-16-1_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-16-2_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=80.00
+New "Linecode.RS_1-16-2_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=80.00
+New "Linecode.RS_1-16-2_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=80.00
+New "Linecode.RS_1-16-2_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=80.00
+
+New "Linecode.RS_1-16-3_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=71.00
+New "Linecode.RS_1-16-3_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=71.00
+New "Linecode.RS_1-16-3_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=71.00
+New "Linecode.RS_1-16-3_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=71.00
+
+New "Linecode.RS_1-25-1_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-25-1_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-25-1_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-25-1_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-25-2_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+New "Linecode.RS_1-25-2_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+New "Linecode.RS_1-25-2_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+New "Linecode.RS_1-25-2_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+
+New "Linecode.RS_1-25-3_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=96.00
+New "Linecode.RS_1-25-3_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=96.00
+New "Linecode.RS_1-25-3_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=96.00
+New "Linecode.RS_1-25-3_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=96.00
+
+New "Linecode.RS_1-35-1_1" nphases=1 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-35-1_2" nphases=2 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-35-1_3" nphases=3 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-35-1_4" nphases=4 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-35-2_1" nphases=1 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-35-2_2" nphases=2 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-35-2_3" nphases=3 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-35-2_4" nphases=4 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-35-3_1" nphases=1 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.RS_1-35-3_2" nphases=2 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.RS_1-35-3_3" nphases=3 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.RS_1-35-3_4" nphases=4 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+
+New "Linecode.RS_1-50-1_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-50-1_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-50-1_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-50-1_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-50-3_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.RS_1-50-3_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.RS_1-50-3_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.RS_1-50-3_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+
+New "Linecode.RS_1-6-1_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-1_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-1_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-1_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-6-2_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-2_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-2_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-2_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-6-3_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-3_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-3_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-6-3_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-70-1_1" nphases=1 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-70-1_2" nphases=2 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-70-1_3" nphases=3 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_1-70-1_4" nphases=4 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_1-70-3_1" nphases=1 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.RS_1-70-3_2" nphases=2 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.RS_1-70-3_3" nphases=3 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.RS_1-70-3_4" nphases=4 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+
+New "Linecode.RS_10-2C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10-2C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10-2C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10-2C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_10_1_1" nphases=1 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_1_2" nphases=2 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_1_3" nphases=3 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_1_4" nphases=4 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_10_1C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_1C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_1C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_1C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_10_1CN_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_1CN_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_1CN_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_1CN_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_10_2_1" nphases=1 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_2_2" nphases=2 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_2_3" nphases=3 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_2_4" nphases=4 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_10_3_1" nphases=1 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_3_2" nphases=2 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_3_3" nphases=3 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_10_3_4" nphases=4 basefreq=60 r1=2.0820 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_10_3C_1" nphases=1 basefreq=60 r1=0.1880 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_3C_2" nphases=2 basefreq=60 r1=0.1880 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_3C_3" nphases=3 basefreq=60 r1=0.1880 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_10_3C_4" nphases=4 basefreq=60 r1=0.1880 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_11_2C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_11_2C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_11_2C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_11_2C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_122_2_1" nphases=1 basefreq=60 r1=0.2890 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_122_2_2" nphases=2 basefreq=60 r1=0.2890 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_122_2_3" nphases=3 basefreq=60 r1=0.2890 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_122_2_4" nphases=4 basefreq=60 r1=0.2890 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_16-1_1" nphases=1 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-1_2" nphases=2 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-1_3" nphases=3 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-1_4" nphases=4 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_16-2_1" nphases=1 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-2_2" nphases=2 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-2_3" nphases=3 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-2_4" nphases=4 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_16-3_1" nphases=1 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-3_2" nphases=2 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-3_3" nphases=3 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_16-3_4" nphases=4 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_16-3C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_16-3C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_16-3C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_16-3C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_16_1C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_16_1C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_16_1C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_16_1C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_17_2C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_17_2C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_17_2C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_17_2C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_18_2_1" nphases=1 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_18_2_2" nphases=2 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_18_2_3" nphases=3 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_18_2_4" nphases=4 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_18_3_1" nphases=1 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_18_3_2" nphases=2 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_18_3_3" nphases=3 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_18_3_4" nphases=4 basefreq=60 r1=1.3080 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_27_1_1" nphases=1 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_1_2" nphases=2 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_1_3" nphases=3 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_1_4" nphases=4 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_27_2_1" nphases=1 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_2_2" nphases=2 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_2_3" nphases=3 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_2_4" nphases=4 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_27_3_1" nphases=1 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_3_2" nphases=2 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_3_3" nphases=3 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_27_3_4" nphases=4 basefreq=60 r1=0.8270 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_35_3_1" nphases=1 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_35_3_2" nphases=2 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_35_3_3" nphases=3 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_35_3_4" nphases=4 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_36_3C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_36_3C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_36_3C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_36_3C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_38_2_1" nphases=1 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_38_2_2" nphases=2 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_38_2_3" nphases=3 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_38_2_4" nphases=4 basefreq=60 r1=0.5960 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_4_1_1" nphases=1 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_1_2" nphases=2 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_1_3" nphases=3 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_1_4" nphases=4 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_4_1C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_4_1C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_4_1C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_4_1C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_4_2_1" nphases=1 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_2_2" nphases=2 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_2_3" nphases=3 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_2_4" nphases=4 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_4_3_1" nphases=1 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_3_2" nphases=2 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_3_3" nphases=3 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_4_3_4" nphases=4 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_52_1_1" nphases=1 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_52_1_2" nphases=2 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_52_1_3" nphases=3 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_52_1_4" nphases=4 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_52_3_1" nphases=1 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_52_3_2" nphases=2 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_52_3_3" nphases=3 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_52_3_4" nphases=4 basefreq=60 r1=0.7320 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_6_3_1" nphases=1 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_6_3_2" nphases=2 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_6_3_3" nphases=3 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_6_3_4" nphases=4 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_6_3C_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_6_3C_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_6_3C_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+New "Linecode.RS_6_3C_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=240.00
+
+New "Linecode.RS_72_3_1" nphases=1 basefreq=60 r1=0.5060 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_72_3_2" nphases=2 basefreq=60 r1=0.5060 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_72_3_3" nphases=3 basefreq=60 r1=0.5060 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_72_3_4" nphases=4 basefreq=60 r1=0.5060 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_8_1_1" nphases=1 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_8_1_2" nphases=2 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_8_1_3" nphases=3 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_8_1_4" nphases=4 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_8_2_1" nphases=1 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_8_2_2" nphases=2 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_8_2_3" nphases=3 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_8_2_4" nphases=4 basefreq=60 r1=2.5000 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.RS_97_3_1" nphases=1 basefreq=60 r1=0.3650 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_97_3_2" nphases=2 basefreq=60 r1=0.3650 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_97_3_3" nphases=3 basefreq=60 r1=0.3650 x1=1.5000 units=km normamps=80.00
+New "Linecode.RS_97_3_4" nphases=4 basefreq=60 r1=0.3650 x1=1.5000 units=km normamps=80.00
+
+New "Linecode.S_35_1_1" nphases=1 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+New "Linecode.S_35_1_2" nphases=2 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+New "Linecode.S_35_1_3" nphases=3 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+New "Linecode.S_35_1_4" nphases=4 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+
+New "Linecode.S_35_3_1" nphases=1 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+New "Linecode.S_35_3_2" nphases=2 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+New "Linecode.S_35_3_3" nphases=3 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+New "Linecode.S_35_3_4" nphases=4 basefreq=60 r1=0.5960 x1=2.0000 units=km normamps=275.00
+
+New "Linecode.S_50_1_1" nphases=1 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=146.00
+New "Linecode.S_50_1_2" nphases=2 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=146.00
+New "Linecode.S_50_1_3" nphases=3 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=146.00
+New "Linecode.S_50_1_4" nphases=4 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=146.00
+
+New "Linecode.S_50_3_1" nphases=1 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=270.00
+New "Linecode.S_50_3_2" nphases=2 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=270.00
+New "Linecode.S_50_3_3" nphases=3 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=270.00
+New "Linecode.S_50_3_4" nphases=4 basefreq=60 r1=0.4410 x1=2.0000 units=km normamps=270.00
+
+New "Linecode.T_1002_1_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_1_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_1_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_1_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_1002_2_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_2_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_2_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_2_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_1002_3_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_3_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_3_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1002_3_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_1003_2_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_1003_2_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_1003_2_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_1003_2_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_1003_3_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_1003_3_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_1003_3_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_1003_3_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_1004_3_1" nphases=1 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_1004_3_2" nphases=2 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_1004_3_3" nphases=3 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_1004_3_4" nphases=4 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+
+New "Linecode.T_1008_2_1" nphases=1 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_1008_2_2" nphases=2 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_1008_2_3" nphases=3 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_1008_2_4" nphases=4 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+
+New "Linecode.T_1008_3_1" nphases=1 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_1008_3_2" nphases=2 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_1008_3_3" nphases=3 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_1008_3_4" nphases=4 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+
+New "Linecode.T_1019_1_1" nphases=1 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_1_2" nphases=2 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_1_3" nphases=3 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_1_4" nphases=4 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+
+New "Linecode.T_1019_2_1" nphases=1 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_2_2" nphases=2 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_2_3" nphases=3 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_2_4" nphases=4 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+
+New "Linecode.T_1019_3_1" nphases=1 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_3_2" nphases=2 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_3_3" nphases=3 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+New "Linecode.T_1019_3_4" nphases=4 basefreq=60 r1=2.0820 x1=0.1200 units=km normamps=73.00
+
+New "Linecode.T_1023_1_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_1_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_1_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_1_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_1023_2_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_2_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_2_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_2_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_1023_3_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_3_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_3_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_1023_3_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_1027_3_1" nphases=1 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+New "Linecode.T_1027_3_2" nphases=2 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+New "Linecode.T_1027_3_3" nphases=3 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+New "Linecode.T_1027_3_4" nphases=4 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+
+New "Linecode.T_1029_2_1" nphases=1 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_1029_2_2" nphases=2 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_1029_2_3" nphases=3 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_1029_2_4" nphases=4 basefreq=60 r1=1.1100 x1=0.1000 units=km normamps=120.00
+
+New "Linecode.T_103-1_1" nphases=1 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_103-1_2" nphases=2 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_103-1_3" nphases=3 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_103-1_4" nphases=4 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_1030_3_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_1030_3_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_1030_3_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_1030_3_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+
+New "Linecode.T_1032-3_1" nphases=1 basefreq=60 r1=0.3050 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_1032-3_2" nphases=2 basefreq=60 r1=0.3050 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_1032-3_3" nphases=3 basefreq=60 r1=0.3050 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_1032-3_4" nphases=4 basefreq=60 r1=0.3050 x1=0.1000 units=km normamps=188.00
+
+New "Linecode.T_1035_3_1" nphases=1 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_1035_3_2" nphases=2 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_1035_3_3" nphases=3 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_1035_3_4" nphases=4 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+
+New "Linecode.T_1037_1_1" nphases=1 basefreq=60 r1=0.3060 x1=1.5000 units=km normamps=470.00
+New "Linecode.T_1037_1_2" nphases=2 basefreq=60 r1=0.3060 x1=1.5000 units=km normamps=470.00
+New "Linecode.T_1037_1_3" nphases=3 basefreq=60 r1=0.3060 x1=1.5000 units=km normamps=470.00
+New "Linecode.T_1037_1_4" nphases=4 basefreq=60 r1=0.3060 x1=1.5000 units=km normamps=470.00
+
+New "Linecode.T_1038_1_1" nphases=1 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=56.00
+New "Linecode.T_1038_1_2" nphases=2 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=56.00
+New "Linecode.T_1038_1_3" nphases=3 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=56.00
+New "Linecode.T_1038_1_4" nphases=4 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=56.00
+
+New "Linecode.T_1038_3_1" nphases=1 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=140.00
+New "Linecode.T_1038_3_2" nphases=2 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=140.00
+New "Linecode.T_1038_3_3" nphases=3 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=140.00
+New "Linecode.T_1038_3_4" nphases=4 basefreq=60 r1=0.4410 x1=0.1300 units=km normamps=140.00
+
+New "Linecode.T_1039_1_1" nphases=1 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=56.00
+New "Linecode.T_1039_1_2" nphases=2 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=56.00
+New "Linecode.T_1039_1_3" nphases=3 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=56.00
+New "Linecode.T_1039_1_4" nphases=4 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=56.00
+
+New "Linecode.T_1039_3_1" nphases=1 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=120.00
+New "Linecode.T_1039_3_2" nphases=2 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=120.00
+New "Linecode.T_1039_3_3" nphases=3 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=120.00
+New "Linecode.T_1039_3_4" nphases=4 basefreq=60 r1=0.5960 x1=0.1300 units=km normamps=120.00
+
+New "Linecode.T_104-1_1" nphases=1 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_104-1_2" nphases=2 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_104-1_3" nphases=3 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_104-1_4" nphases=4 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_1040_3_1" nphases=1 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_1040_3_2" nphases=2 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_1040_3_3" nphases=3 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_1040_3_4" nphases=4 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+
+New "Linecode.T_1043_3_1" nphases=1 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+New "Linecode.T_1043_3_2" nphases=2 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+New "Linecode.T_1043_3_3" nphases=3 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+New "Linecode.T_1043_3_4" nphases=4 basefreq=60 r1=0.2890 x1=0.1000 units=km normamps=275.00
+
+New "Linecode.T_105_1_1" nphases=1 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_105_1_2" nphases=2 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_105_1_3" nphases=3 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_105_1_4" nphases=4 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_11_1_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_1_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_1_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_1_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_11_2_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_2_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_2_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_2_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_11_3_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_3_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_3_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_11_3_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_120_3_1" nphases=1 basefreq=60 r1=0.5060 x1=0.1500 units=km normamps=144.00
+New "Linecode.T_120_3_2" nphases=2 basefreq=60 r1=0.5060 x1=0.1500 units=km normamps=144.00
+New "Linecode.T_120_3_3" nphases=3 basefreq=60 r1=0.5060 x1=0.1500 units=km normamps=144.00
+New "Linecode.T_120_3_4" nphases=4 basefreq=60 r1=0.5060 x1=0.1500 units=km normamps=144.00
+
+New "Linecode.T_122_3_1" nphases=1 basefreq=60 r1=0.2890 x1=0.1400 units=km normamps=196.00
+New "Linecode.T_122_3_2" nphases=2 basefreq=60 r1=0.2890 x1=0.1400 units=km normamps=196.00
+New "Linecode.T_122_3_3" nphases=3 basefreq=60 r1=0.2890 x1=0.1400 units=km normamps=196.00
+New "Linecode.T_122_3_4" nphases=4 basefreq=60 r1=0.2890 x1=0.1400 units=km normamps=196.00
+
+New "Linecode.T_124_3_1" nphases=1 basefreq=60 r1=0.1880 x1=0.1300 units=km normamps=246.00
+New "Linecode.T_124_3_2" nphases=2 basefreq=60 r1=0.1880 x1=0.1300 units=km normamps=246.00
+New "Linecode.T_124_3_3" nphases=3 basefreq=60 r1=0.1880 x1=0.1300 units=km normamps=246.00
+New "Linecode.T_124_3_4" nphases=4 basefreq=60 r1=0.1880 x1=0.1300 units=km normamps=246.00
+
+New "Linecode.T_12_1_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_1_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_1_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_1_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_12_2_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_2_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_2_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_2_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_12_3_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_3_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_3_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_12_3_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_60_2_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_2_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_2_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_2_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_60_3_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_3_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_3_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_3_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_62_3_1" nphases=1 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_62_3_2" nphases=2 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_62_3_3" nphases=3 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_62_3_4" nphases=4 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+
+New "Linecode.T_64_1_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_64_1_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_64_1_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_64_1_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_64_2_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_64_2_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_64_2_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_64_2_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_67_1_1" nphases=1 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+New "Linecode.T_67_1_2" nphases=2 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+New "Linecode.T_67_1_3" nphases=3 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+New "Linecode.T_67_1_4" nphases=4 basefreq=60 r1=0.0600 x1=0.1200 units=km normamps=96.00
+
+New "Linecode.T_67_2_1" nphases=1 basefreq=60 r1=0.1600 x1=0.2500 units=km normamps=120.00
+New "Linecode.T_67_2_2" nphases=2 basefreq=60 r1=0.1600 x1=0.2500 units=km normamps=120.00
+New "Linecode.T_67_2_3" nphases=3 basefreq=60 r1=0.1600 x1=0.2500 units=km normamps=120.00
+New "Linecode.T_67_2_4" nphases=4 basefreq=60 r1=0.1600 x1=0.2500 units=km normamps=120.00
+
+New "Linecode.T_68_1_1" nphases=1 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+New "Linecode.T_68_1_2" nphases=2 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+New "Linecode.T_68_1_3" nphases=3 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+New "Linecode.T_68_1_4" nphases=4 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+
+New "Linecode.T_68_2_1" nphases=1 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=80.00
+New "Linecode.T_68_2_2" nphases=2 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=80.00
+New "Linecode.T_68_2_3" nphases=3 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=80.00
+New "Linecode.T_68_2_4" nphases=4 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=80.00
+
+New "Linecode.T_68_3_1" nphases=1 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+New "Linecode.T_68_3_2" nphases=2 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+New "Linecode.T_68_3_3" nphases=3 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+New "Linecode.T_68_3_4" nphases=4 basefreq=60 r1=2.1790 x1=0.1000 units=km normamps=71.00
+
+New "Linecode.T_69_2_1" nphases=1 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_69_2_2" nphases=2 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_69_2_3" nphases=3 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_69_2_4" nphases=4 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+
+New "Linecode.T_700_3_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=270.00
+New "Linecode.T_700_3_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=270.00
+New "Linecode.T_700_3_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=270.00
+New "Linecode.T_700_3_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=270.00
+
+New "Linecode.T_74_1_1" nphases=1 basefreq=60 r1=8.4290 x1=0.5200 units=km normamps=42.00
+New "Linecode.T_74_1_2" nphases=2 basefreq=60 r1=8.4290 x1=0.5200 units=km normamps=42.00
+New "Linecode.T_74_1_3" nphases=3 basefreq=60 r1=8.4290 x1=0.5200 units=km normamps=42.00
+New "Linecode.T_74_1_4" nphases=4 basefreq=60 r1=8.4290 x1=0.5200 units=km normamps=42.00
+
+New "Linecode.T_74_3_1" nphases=1 basefreq=60 r1=8.4290 x1=0.2500 units=km normamps=42.00
+New "Linecode.T_74_3_2" nphases=2 basefreq=60 r1=8.4290 x1=0.2500 units=km normamps=42.00
+New "Linecode.T_74_3_3" nphases=3 basefreq=60 r1=8.4290 x1=0.2500 units=km normamps=42.00
+New "Linecode.T_74_3_4" nphases=4 basefreq=60 r1=8.4290 x1=0.2500 units=km normamps=42.00
+
+New "Linecode.T_78_1_1" nphases=1 basefreq=60 r1=0.6130 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_78_1_2" nphases=2 basefreq=60 r1=0.6130 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_78_1_3" nphases=3 basefreq=60 r1=0.6130 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_78_1_4" nphases=4 basefreq=60 r1=0.6130 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_79_3_1" nphases=1 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_79_3_2" nphases=2 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_79_3_3" nphases=3 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_79_3_4" nphases=4 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_801_3_1" nphases=1 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_801_3_2" nphases=2 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_801_3_3" nphases=3 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_801_3_4" nphases=4 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+
+New "Linecode.T_80_1_1" nphases=1 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_80_1_2" nphases=2 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_80_1_3" nphases=3 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_80_1_4" nphases=4 basefreq=60 r1=0.4860 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_81_1_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_1_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_1_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_1_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_81_2_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_2_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_2_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_2_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_81_3_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_3_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_3_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_81_3_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_83_1_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_83_1_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_83_1_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_83_1_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_83_3_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_83_3_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_83_3_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_83_3_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_86_2_1" nphases=1 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_86_2_2" nphases=2 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_86_2_3" nphases=3 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_86_2_4" nphases=4 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+
+New "Linecode.T_89_1_1" nphases=1 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_1_2" nphases=2 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_1_3" nphases=3 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_1_4" nphases=4 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+
+New "Linecode.T_89_2_1" nphases=1 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_2_2" nphases=2 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_2_3" nphases=3 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_2_4" nphases=4 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+
+New "Linecode.T_89_3_1" nphases=1 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_3_2" nphases=2 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_3_3" nphases=3 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+New "Linecode.T_89_3_4" nphases=4 basefreq=60 r1=0.9750 x1=0.4600 units=km normamps=192.00
+
+New "Linecode.T_93_1_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_1_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_1_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_1_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_93_2_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_2_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_2_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_2_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_93_3_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_3_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_3_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_93_3_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_98_3_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_98_3_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_98_3_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_98_3_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_9_1_1" nphases=1 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_1_2" nphases=2 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_1_3" nphases=3 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_1_4" nphases=4 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+
+New "Linecode.T_9_2_1" nphases=1 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_2_2" nphases=2 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_2_3" nphases=3 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_2_4" nphases=4 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+
+New "Linecode.T_9_3_1" nphases=1 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_3_2" nphases=2 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_3_3" nphases=3 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_9_3_4" nphases=4 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+
+New "Linecode.T_13_1_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_1_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_1_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_1_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_13_2_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_2_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_2_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_2_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_13_3_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_3_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_3_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_13_3_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_15_1_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_15_1_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_15_1_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_15_1_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_16_3_1" nphases=1 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=510.00
+New "Linecode.T_16_3_2" nphases=2 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=510.00
+New "Linecode.T_16_3_3" nphases=3 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=510.00
+New "Linecode.T_16_3_4" nphases=4 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=510.00
+
+New "Linecode.T_17_1_1" nphases=1 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_17_1_2" nphases=2 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_17_1_3" nphases=3 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_17_1_4" nphases=4 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+
+New "Linecode.T_17_3_1" nphases=1 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_17_3_2" nphases=2 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_17_3_3" nphases=3 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_17_3_4" nphases=4 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+
+New "Linecode.T_182_1N_1" nphases=1 basefreq=60 r1=0.6000 x1=0.6000 units=km normamps=84.00
+New "Linecode.T_182_1N_2" nphases=2 basefreq=60 r1=0.6000 x1=0.6000 units=km normamps=84.00
+New "Linecode.T_182_1N_3" nphases=3 basefreq=60 r1=0.6000 x1=0.6000 units=km normamps=84.00
+New "Linecode.T_182_1N_4" nphases=4 basefreq=60 r1=0.6000 x1=0.6000 units=km normamps=84.00
+
+New "Linecode.T_18_1_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_18_1_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_18_1_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_18_1_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_19_3_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_19_3_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_19_3_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_19_3_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_21_3_1" nphases=1 basefreq=60 r1=0.3800 x1=0.4300 units=km normamps=325.00
+New "Linecode.T_21_3_2" nphases=2 basefreq=60 r1=0.3800 x1=0.4300 units=km normamps=325.00
+New "Linecode.T_21_3_3" nphases=3 basefreq=60 r1=0.3800 x1=0.4300 units=km normamps=325.00
+New "Linecode.T_21_3_4" nphases=4 basefreq=60 r1=0.3800 x1=0.4300 units=km normamps=325.00
+
+New "Linecode.T_22_1_1" nphases=1 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_22_1_2" nphases=2 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_22_1_3" nphases=3 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_22_1_4" nphases=4 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_23_1_1" nphases=1 basefreq=60 r1=0.9750 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_23_1_2" nphases=2 basefreq=60 r1=0.9750 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_23_1_3" nphases=3 basefreq=60 r1=0.9750 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_23_1_4" nphases=4 basefreq=60 r1=0.9750 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_266_3_1" nphases=1 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=434.00
+New "Linecode.T_266_3_2" nphases=2 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=434.00
+New "Linecode.T_266_3_3" nphases=3 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=434.00
+New "Linecode.T_266_3_4" nphases=4 basefreq=60 r1=0.2400 x1=0.4200 units=km normamps=434.00
+
+New "Linecode.T_27_3_1" nphases=1 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_27_3_2" nphases=2 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_27_3_3" nphases=3 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_27_3_4" nphases=4 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+
+New "Linecode.T_28_2_1" nphases=1 basefreq=60 r1=0.4100 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_28_2_2" nphases=2 basefreq=60 r1=0.4100 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_28_2_3" nphases=3 basefreq=60 r1=0.4100 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_28_2_4" nphases=4 basefreq=60 r1=0.4100 x1=0.1000 units=km normamps=235.00
+
+New "Linecode.T_28_3_1" nphases=1 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_28_3_2" nphases=2 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_28_3_3" nphases=3 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+New "Linecode.T_28_3_4" nphases=4 basefreq=60 r1=0.3650 x1=0.1000 units=km normamps=235.00
+
+New "Linecode.T_29_1_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_29_1_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_29_1_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_29_1_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_29_3_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_29_3_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_29_3_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_29_3_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_30_1_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_1_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_1_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_1_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_30_2_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_2_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_2_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_2_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_30_3_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_3_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_3_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_30_3_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_31_1_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_1_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_1_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_1_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_31_2_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_2_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_2_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_2_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_31_3_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_3_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_3_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_31_3_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_32_1_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_32_1_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_32_1_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_32_1_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_32_2_A_1" nphases=1 basefreq=60 r1=0.3060 x1=0.4025 units=km normamps=470.00
+New "Linecode.T_32_2_A_2" nphases=2 basefreq=60 r1=0.3060 x1=0.4025 units=km normamps=470.00
+New "Linecode.T_32_2_A_3" nphases=3 basefreq=60 r1=0.3060 x1=0.4025 units=km normamps=470.00
+New "Linecode.T_32_2_A_4" nphases=4 basefreq=60 r1=0.3060 x1=0.4025 units=km normamps=470.00
+
+New "Linecode.T_32_3_1" nphases=1 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_32_3_2" nphases=2 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_32_3_3" nphases=3 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+New "Linecode.T_32_3_4" nphases=4 basefreq=60 r1=0.3000 x1=0.4200 units=km normamps=470.00
+
+New "Linecode.T_336_3_1" nphases=1 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_336_3_2" nphases=2 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_336_3_3" nphases=3 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+New "Linecode.T_336_3_4" nphases=4 basefreq=60 r1=0.1900 x1=0.4000 units=km normamps=590.00
+
+New "Linecode.T_33_1_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_1_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_1_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_1_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_33_2_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_2_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_2_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_2_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_33_3_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_3_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_3_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_33_3_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_34_1_1" nphases=1 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+New "Linecode.T_34_1_2" nphases=2 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+New "Linecode.T_34_1_3" nphases=3 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+New "Linecode.T_34_1_4" nphases=4 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+
+New "Linecode.T_34_3_1" nphases=1 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+New "Linecode.T_34_3_2" nphases=2 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+New "Linecode.T_34_3_3" nphases=3 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+New "Linecode.T_34_3_4" nphases=4 basefreq=60 r1=0.2890 x1=0.2700 units=km normamps=481.00
+
+New "Linecode.T_35_3_1" nphases=1 basefreq=60 r1=0.2360 x1=0.2700 units=km normamps=547.00
+New "Linecode.T_35_3_2" nphases=2 basefreq=60 r1=0.2360 x1=0.2700 units=km normamps=547.00
+New "Linecode.T_35_3_3" nphases=3 basefreq=60 r1=0.2360 x1=0.2700 units=km normamps=547.00
+New "Linecode.T_35_3_4" nphases=4 basefreq=60 r1=0.2360 x1=0.2700 units=km normamps=547.00
+
+New "Linecode.T_36_1_1" nphases=1 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_36_1_2" nphases=2 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_36_1_3" nphases=3 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_36_1_4" nphases=4 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+
+New "Linecode.T_36_3_1" nphases=1 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_36_3_2" nphases=2 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_36_3_3" nphases=3 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+New "Linecode.T_36_3_4" nphases=4 basefreq=60 r1=0.1880 x1=0.2600 units=km normamps=630.00
+
+New "Linecode.T_37_1_1" nphases=1 basefreq=60 r1=0.1430 x1=0.2500 units=km normamps=750.00
+New "Linecode.T_37_1_2" nphases=2 basefreq=60 r1=0.1430 x1=0.2500 units=km normamps=750.00
+New "Linecode.T_37_1_3" nphases=3 basefreq=60 r1=0.1430 x1=0.2500 units=km normamps=750.00
+New "Linecode.T_37_1_4" nphases=4 basefreq=60 r1=0.1430 x1=0.2500 units=km normamps=750.00
+
+New "Linecode.T_38_1_1" nphases=1 basefreq=60 r1=0.5060 x1=0.3100 units=km normamps=338.00
+New "Linecode.T_38_1_2" nphases=2 basefreq=60 r1=0.5060 x1=0.3100 units=km normamps=338.00
+New "Linecode.T_38_1_3" nphases=3 basefreq=60 r1=0.5060 x1=0.3100 units=km normamps=338.00
+New "Linecode.T_38_1_4" nphases=4 basefreq=60 r1=0.5060 x1=0.3100 units=km normamps=338.00
+
+New "Linecode.T_38_3_1" nphases=1 basefreq=60 r1=0.5700 x1=0.3100 units=km normamps=224.00
+New "Linecode.T_38_3_2" nphases=2 basefreq=60 r1=0.5700 x1=0.3100 units=km normamps=224.00
+New "Linecode.T_38_3_3" nphases=3 basefreq=60 r1=0.5700 x1=0.3100 units=km normamps=224.00
+New "Linecode.T_38_3_4" nphases=4 basefreq=60 r1=0.5700 x1=0.3100 units=km normamps=224.00
+
+New "Linecode.T_39_1_1" nphases=1 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+New "Linecode.T_39_1_2" nphases=2 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+New "Linecode.T_39_1_3" nphases=3 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+New "Linecode.T_39_1_4" nphases=4 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+
+New "Linecode.T_39_3_1" nphases=1 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+New "Linecode.T_39_3_2" nphases=2 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+New "Linecode.T_39_3_3" nphases=3 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+New "Linecode.T_39_3_4" nphases=4 basefreq=60 r1=1.5510 x1=0.4700 units=km normamps=150.00
+
+New "Linecode.T_41_1_1" nphases=1 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+New "Linecode.T_41_1_2" nphases=2 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+New "Linecode.T_41_1_3" nphases=3 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+New "Linecode.T_41_1_4" nphases=4 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+
+New "Linecode.T_41_3_1" nphases=1 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+New "Linecode.T_41_3_2" nphases=2 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+New "Linecode.T_41_3_3" nphases=3 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+New "Linecode.T_41_3_4" nphases=4 basefreq=60 r1=0.4860 x1=0.4300 units=km normamps=300.00
+
+New "Linecode.T_42_3_1" nphases=1 basefreq=60 r1=0.3060 x1=0.4100 units=km normamps=396.00
+New "Linecode.T_42_3_2" nphases=2 basefreq=60 r1=0.3060 x1=0.4100 units=km normamps=396.00
+New "Linecode.T_42_3_3" nphases=3 basefreq=60 r1=0.3060 x1=0.4100 units=km normamps=396.00
+New "Linecode.T_42_3_4" nphases=4 basefreq=60 r1=0.3060 x1=0.4100 units=km normamps=396.00
+
+New "Linecode.T_43_2_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_43_2_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_43_2_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_43_2_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_43_3_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_43_3_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_43_3_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_43_3_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_446_1_1" nphases=1 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_446_1_2" nphases=2 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_446_1_3" nphases=3 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_446_1_4" nphases=4 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+
+New "Linecode.T_446_3_1" nphases=1 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_446_3_2" nphases=2 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_446_3_3" nphases=3 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+New "Linecode.T_446_3_4" nphases=4 basefreq=60 r1=3.5140 x1=0.1000 units=km normamps=53.00
+
+New "Linecode.T_45_2_1" nphases=1 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_45_2_2" nphases=2 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_45_2_3" nphases=3 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_45_2_4" nphases=4 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+
+New "Linecode.T_45_3_1" nphases=1 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_45_3_2" nphases=2 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_45_3_3" nphases=3 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+New "Linecode.T_45_3_4" nphases=4 basefreq=60 r1=0.9910 x1=0.1000 units=km normamps=120.00
+
+New "Linecode.T_46-1_1" nphases=1 basefreq=60 r1=0.5700 x1=0.1000 units=km normamps=160.00
+New "Linecode.T_46-1_2" nphases=2 basefreq=60 r1=0.5700 x1=0.1000 units=km normamps=160.00
+New "Linecode.T_46-1_3" nphases=3 basefreq=60 r1=0.5700 x1=0.1000 units=km normamps=160.00
+New "Linecode.T_46-1_4" nphases=4 basefreq=60 r1=0.5700 x1=0.1000 units=km normamps=160.00
+
+New "Linecode.T_46_2_1" nphases=1 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_46_2_2" nphases=2 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_46_2_3" nphases=3 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_46_2_4" nphases=4 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+
+New "Linecode.T_46_3_1" nphases=1 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_46_3_2" nphases=2 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_46_3_3" nphases=3 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+New "Linecode.T_46_3_4" nphases=4 basefreq=60 r1=0.5060 x1=0.1000 units=km normamps=188.00
+
+New "Linecode.T_47_1_1" nphases=1 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+New "Linecode.T_47_1_2" nphases=2 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+New "Linecode.T_47_1_3" nphases=3 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+New "Linecode.T_47_1_4" nphases=4 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+
+New "Linecode.T_47_3_1" nphases=1 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+New "Linecode.T_47_3_2" nphases=2 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+New "Linecode.T_47_3_3" nphases=3 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+New "Linecode.T_47_3_4" nphases=4 basefreq=60 r1=0.9910 x1=0.3200 units=km normamps=224.00
+
+New "Linecode.T_48-3_1" nphases=1 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_48-3_2" nphases=2 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_48-3_3" nphases=3 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_48-3_4" nphases=4 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+
+New "Linecode.T_48_1_1" nphases=1 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_48_1_2" nphases=2 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_48_1_3" nphases=3 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_48_1_4" nphases=4 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+
+New "Linecode.T_50_1_1" nphases=1 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_50_1_2" nphases=2 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_50_1_3" nphases=3 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_50_1_4" nphases=4 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+
+New "Linecode.T_50_3_1" nphases=1 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_50_3_2" nphases=2 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_50_3_3" nphases=3 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+New "Linecode.T_50_3_4" nphases=4 basefreq=60 r1=0.7320 x1=0.3100 units=km normamps=270.00
+
+New "Linecode.T_519_3_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_519_3_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_519_3_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_519_3_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_51_3_1" nphases=1 basefreq=60 r1=0.3650 x1=0.2800 units=km normamps=414.00
+New "Linecode.T_51_3_2" nphases=2 basefreq=60 r1=0.3650 x1=0.2800 units=km normamps=414.00
+New "Linecode.T_51_3_3" nphases=3 basefreq=60 r1=0.3650 x1=0.2800 units=km normamps=414.00
+New "Linecode.T_51_3_4" nphases=4 basefreq=60 r1=0.3650 x1=0.2800 units=km normamps=414.00
+
+New "Linecode.T_520_1_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_1_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_1_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_1_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_520_2_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_2_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_2_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_2_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_520_3_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_3_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_3_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_520_3_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_521_2_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_521_2_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_521_2_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_521_2_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_521_3_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_521_3_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_521_3_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_521_3_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_522_2_1" nphases=1 basefreq=60 r1=0.1380 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_522_2_2" nphases=2 basefreq=60 r1=0.1380 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_522_2_3" nphases=3 basefreq=60 r1=0.1380 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_522_2_4" nphases=4 basefreq=60 r1=0.1380 x1=0.5200 units=km normamps=108.00
+
+New "Linecode.T_523_3_1" nphases=1 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_523_3_2" nphases=2 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_523_3_3" nphases=3 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+New "Linecode.T_523_3_4" nphases=4 basefreq=60 r1=2.4400 x1=0.5000 units=km normamps=140.00
+
+New "Linecode.T_524_3_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_524_3_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_524_3_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_524_3_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_527_2_1" nphases=1 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_527_2_2" nphases=2 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_527_2_3" nphases=3 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_527_2_4" nphases=4 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+
+New "Linecode.T_527_3_1" nphases=1 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_527_3_2" nphases=2 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_527_3_3" nphases=3 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_527_3_4" nphases=4 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+
+New "Linecode.T_529_3_1" nphases=1 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_529_3_2" nphases=2 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_529_3_3" nphases=3 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+New "Linecode.T_529_3_4" nphases=4 basefreq=60 r1=1.5300 x1=0.4900 units=km normamps=175.00
+
+New "Linecode.T_52_2_1" nphases=1 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_52_2_2" nphases=2 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_52_2_3" nphases=3 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_52_2_4" nphases=4 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+
+New "Linecode.T_52_3_1" nphases=1 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_52_3_2" nphases=2 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_52_3_3" nphases=3 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+New "Linecode.T_52_3_4" nphases=4 basefreq=60 r1=0.5900 x1=0.4700 units=km normamps=276.00
+
+New "Linecode.T_530_3_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_530_3_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_530_3_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_530_3_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_531_2_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_531_2_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_531_2_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_531_2_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_531_3_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_531_3_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_531_3_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_531_3_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_536_2_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_536_2_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_536_2_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_536_2_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_536_3_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_536_3_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_536_3_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_536_3_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_537_3_1" nphases=1 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_537_3_2" nphases=2 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_537_3_3" nphases=3 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_537_3_4" nphases=4 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+
+New "Linecode.T_539_1_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_1_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_1_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_1_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_539_2_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_2_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_2_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_2_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_539_3_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_3_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_3_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_539_3_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_53_3_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_53_3_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_53_3_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_53_3_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_542_3_1" nphases=1 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_542_3_2" nphases=2 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_542_3_3" nphases=3 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_542_3_4" nphases=4 basefreq=60 r1=0.9300 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_544_3_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_544_3_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_544_3_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_544_3_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+
+New "Linecode.T_549_1_1" nphases=1 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_549_1_2" nphases=2 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_549_1_3" nphases=3 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_549_1_4" nphases=4 basefreq=60 r1=2.3500 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_54_3_1" nphases=1 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_54_3_2" nphases=2 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_54_3_3" nphases=3 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+New "Linecode.T_54_3_4" nphases=4 basefreq=60 r1=1.4800 x1=0.5100 units=km normamps=144.00
+
+New "Linecode.T_550_2_1" nphases=1 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_550_2_2" nphases=2 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_550_2_3" nphases=3 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+New "Linecode.T_550_2_4" nphases=4 basefreq=60 r1=1.9340 x1=0.5200 units=km normamps=30.00
+
+New "Linecode.T_553_1_1" nphases=1 basefreq=60 r1=0.7400 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_1_2" nphases=2 basefreq=60 r1=0.7400 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_1_3" nphases=3 basefreq=60 r1=0.7400 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_1_4" nphases=4 basefreq=60 r1=0.7400 x1=0.1000 units=km normamps=146.00
+
+New "Linecode.T_553_2_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_2_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_2_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_2_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+
+New "Linecode.T_553_3_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_3_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_3_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_553_3_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+
+New "Linecode.T_554_2_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=182.00
+New "Linecode.T_554_2_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=182.00
+New "Linecode.T_554_2_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=182.00
+New "Linecode.T_554_2_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=182.00
+
+New "Linecode.T_556_2_1" nphases=1 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_556_2_2" nphases=2 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_556_2_3" nphases=3 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+New "Linecode.T_556_2_4" nphases=4 basefreq=60 r1=0.6000 x1=0.4500 units=km normamps=310.00
+
+New "Linecode.T_55_3_1" nphases=1 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_55_3_2" nphases=2 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_55_3_3" nphases=3 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_55_3_4" nphases=4 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+
+New "Linecode.T_565_1_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_1_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_1_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_1_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_565_2_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_2_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_2_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_2_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_565_3_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_3_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_3_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_565_3_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_56_1_1" nphases=1 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_56_1_2" nphases=2 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_56_1_3" nphases=3 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+New "Linecode.T_56_1_4" nphases=4 basefreq=60 r1=0.7320 x1=0.1000 units=km normamps=146.00
+
+New "Linecode.T_571_2_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_571_2_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_571_2_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_571_2_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_571_3_1" nphases=1 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_571_3_2" nphases=2 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_571_3_3" nphases=3 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+New "Linecode.T_571_3_4" nphases=4 basefreq=60 r1=0.4800 x1=0.4400 units=km normamps=360.00
+
+New "Linecode.T_574_2_1" nphases=1 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_574_2_2" nphases=2 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_574_2_3" nphases=3 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_574_2_4" nphases=4 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_574_3_1" nphases=1 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_574_3_2" nphases=2 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_574_3_3" nphases=3 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+New "Linecode.T_574_3_4" nphases=4 basefreq=60 r1=0.6200 x1=0.4900 units=km normamps=204.00
+
+New "Linecode.T_57_1_1" nphases=1 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_1_2" nphases=2 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_1_3" nphases=3 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_1_4" nphases=4 basefreq=60 r1=0.3300 x1=0.0900 units=km normamps=275.00
+
+New "Linecode.T_57_2_1" nphases=1 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_2_2" nphases=2 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_2_3" nphases=3 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_2_4" nphases=4 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+
+New "Linecode.T_57_3_1" nphases=1 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_3_2" nphases=2 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_3_3" nphases=3 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+New "Linecode.T_57_3_4" nphases=4 basefreq=60 r1=0.2890 x1=0.0900 units=km normamps=275.00
+
+New "Linecode.T_59_1_1" nphases=1 basefreq=60 r1=1.5510 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_59_1_2" nphases=2 basefreq=60 r1=1.5510 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_59_1_3" nphases=3 basefreq=60 r1=1.5510 x1=1.5000 units=km normamps=84.00
+New "Linecode.T_59_1_4" nphases=4 basefreq=60 r1=1.5510 x1=1.5000 units=km normamps=84.00
+
+New "Linecode.T_5_2_1" nphases=1 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_5_2_2" nphases=2 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_5_2_3" nphases=3 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_5_2_4" nphases=4 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+
+New "Linecode.T_5_3_1" nphases=1 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_5_3_2" nphases=2 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_5_3_3" nphases=3 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+New "Linecode.T_5_3_4" nphases=4 basefreq=60 r1=2.3500 x1=0.5200 units=km normamps=108.00
+
+New "Linecode.T_60_1_1" nphases=1 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_1_2" nphases=2 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_1_3" nphases=3 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+New "Linecode.T_60_1_4" nphases=4 basefreq=60 r1=0.9600 x1=0.4700 units=km normamps=230.00
+

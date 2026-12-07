@@ -1,3 +1,0 @@
-!New "Line.CMT_REDJ2-05" phases=3 bus1="5732543.1.2.3" bus2="407583.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100
- !Chave MT em estado ABERTO!
-New "Line.CMT_1019486135" phases=3 bus1="6340640-RE-05.1.2.3" bus2="WS1314DWOKMTKCVQZPT5.1.2.3" r1=0.001 r0=0.001 x1=0.0 x0=0.0 c1=0.0 c0=0.0  switch = T length=0.00100

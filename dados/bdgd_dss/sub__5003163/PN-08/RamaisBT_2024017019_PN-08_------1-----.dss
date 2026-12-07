@@ -1,0 +1,628 @@
+New "Line.RBT_1017328135" phases=3 bus1="1585970.1.2.3" bus2="5869149.1.2.3" linecode="RS_10_1_3" length=0.009621400 units=km
+New "Line.RBT_1000606533" phases=3 bus1="1536804.1.2.4" bus2="3223117.1.2.4" linecode="RS_16-2_3" length=0.015801000 units=km
+New "Line.RBT_1017441350" phases=3 bus1="1463597.1.2.3" bus2="5925724.1.2.3" linecode="RS_10_1_3" length=0.023298000 units=km
+New "Line.RBT_1017441352" phases=3 bus1="1463597.1.2.3" bus2="5925725.1.2.3" linecode="RS_10_1_3" length=0.024705900 units=km
+New "Line.RBT_1017441354" phases=3 bus1="1463597.1.2.3" bus2="5925726.1.2.3" linecode="RS_10_1_3" length=0.025297600 units=km
+New "Line.RBT_1000658745" phases=4 bus1="1496632.1.2.3.4" bus2="3275329.1.2.3.4" linecode="RS_16-3_4" length=0.013884400 units=km
+New "Line.RBT_1017441356" phases=3 bus1="1463597.1.2.3" bus2="5925727.1.2.3" linecode="RS_10_1_3" length=0.026126300 units=km
+New "Line.RBT_1017441358" phases=3 bus1="1463597.1.2.3" bus2="5925728.1.2.3" linecode="RS_10_1_3" length=0.024790700 units=km
+New "Line.RBT_1017441370" phases=3 bus1="1463597.1.2.3" bus2="5925734.1.2.3" linecode="RS_10_1_3" length=0.023078300 units=km
+New "Line.RBT_1017441360" phases=3 bus1="1463597.1.2.3" bus2="5925729.1.2.3" linecode="RS_10_1_3" length=0.028108800 units=km
+New "Line.RBT_1017441362" phases=3 bus1="1463597.1.2.3" bus2="5925730.1.2.3" linecode="RS_10_1_3" length=0.021582200 units=km
+New "Line.RBT_1017441364" phases=3 bus1="1463597.1.2.3" bus2="5925731.1.2.3" linecode="RS_10_1_3" length=0.024067200 units=km
+New "Line.RBT_1017441366" phases=3 bus1="1463597.1.2.3" bus2="5925732.1.2.3" linecode="RS_10_1_3" length=0.024733100 units=km
+New "Line.RBT_1017441368" phases=3 bus1="1463597.1.2.3" bus2="5925733.1.2.3" linecode="RS_10_1_3" length=0.023095200 units=km
+New "Line.RBT_1017441372" phases=3 bus1="1463597.1.2.3" bus2="5925735.1.2.3" linecode="RS_10_1_3" length=0.025062300 units=km
+New "Line.RBT_1000659421" phases=4 bus1="1471849.1.2.3.4" bus2="3276005.1.2.3.4" linecode="RS_18_3_4" length=0.020766100 units=km
+New "Line.RBT_1000659921" phases=4 bus1="1263430.1.2.3.4" bus2="3276505.1.2.3.4" linecode="RS_16-3_4" length=0.008049100 units=km
+New "Line.RBT_1000659926" phases=4 bus1="1324019.1.2.3.4" bus2="3276510.1.2.3.4" linecode="RS_18_3_4" length=0.017532100 units=km
+New "Line.RBT_1000659933" phases=4 bus1="1477229.1.2.3.4" bus2="3276517.1.2.3.4" linecode="RS_18_3_4" length=0.014778500 units=km
+New "Line.RBT_1000659938" phases=4 bus1="1480389.1.2.3.4" bus2="3276522.1.2.3.4" linecode="RS_18_3_4" length=0.013698800 units=km
+New "Line.RBT_1000659941" phases=4 bus1="1228053.1.2.3.4" bus2="3276525.1.2.3.4" linecode="RS_18_3_4" length=0.009720200 units=km
+New "Line.RBT_1000659829" phases=4 bus1="1422543.1.2.3.4" bus2="3276413.1.2.3.4" linecode="RS_16-3_4" length=0.015646500 units=km
+New "Line.RBT_1000659843" phases=4 bus1="1230941.1.2.3.4" bus2="3276427.1.2.3.4" linecode="RS_18_3_4" length=0.018297100 units=km
+New "Line.RBT_1017441374" phases=3 bus1="1463597.1.2.3" bus2="5925736.1.2.3" linecode="RS_10_1_3" length=0.024361000 units=km
+New "Line.RBT_1000657722" phases=4 bus1="1261369.1.2.3.4" bus2="3274306.1.2.3.4" linecode="RS_18_3_4" length=0.008769900 units=km
+New "Line.RBT_1017441376" phases=3 bus1="1463597.1.2.3" bus2="5925737.1.2.3" linecode="RS_10_1_3" length=0.021806100 units=km
+New "Line.RBT_1017441378" phases=3 bus1="1463597.1.2.3" bus2="5925738.1.2.3" linecode="RS_10_1_3" length=0.021383900 units=km
+New "Line.RBT_1017441380" phases=3 bus1="1463597.1.2.3" bus2="5925739.1.2.3" linecode="RS_10_1_3" length=0.022715800 units=km
+New "Line.RBT_1000657731" phases=4 bus1="1268002.1.2.3.4" bus2="3274315.1.2.3.4" linecode="RS_16-3_4" length=0.015652200 units=km
+New "Line.RBT_1000657733" phases=4 bus1="1310253.1.2.3.4" bus2="3274317.1.2.3.4" linecode="RS_18_3_4" length=0.012546000 units=km
+New "Line.RBT_1017441382" phases=3 bus1="1463597.1.2.3" bus2="5925740.1.2.3" linecode="RS_10_1_3" length=0.024582600 units=km
+New "Line.RBT_1017441384" phases=3 bus1="1463597.1.2.3" bus2="5925741.1.2.3" linecode="RS_10_1_3" length=0.025031100 units=km
+New "Line.RBT_1000657766" phases=4 bus1="1272831.1.2.3.4" bus2="3274350.1.2.3.4" linecode="RS_16-3_4" length=0.020313400 units=km
+New "Line.RBT_1000657772" phases=4 bus1="1344560.1.2.3.4" bus2="3274356.1.2.3.4" linecode="RS_16-3_4" length=0.052350700 units=km
+New "Line.RBT_1017410940" phases=3 bus1="1455387.1.2.3" bus2="5910519.1.2.3" linecode="RS_10_1_3" length=0.019891700 units=km
+New "Line.RBT_1017410942" phases=3 bus1="1455387.1.2.3" bus2="5910520.1.2.3" linecode="RS_10_1_3" length=0.018288000 units=km
+New "Line.RBT_1000659404" phases=4 bus1="1273069.1.2.3.4" bus2="3275988.1.2.3.4" linecode="RS_16-3_4" length=0.016259700 units=km
+New "Line.RBT_1017410944" phases=3 bus1="1455387.1.2.3" bus2="5910521.1.2.3" linecode="RS_10_1_3" length=0.017393100 units=km
+New "Line.RBT_1017410946" phases=3 bus1="1455387.1.2.3" bus2="5910522.1.2.3" linecode="RS_10_1_3" length=0.018176600 units=km
+New "Line.RBT_1000659409" phases=4 bus1="1241955.1.2.3.4" bus2="3275993.1.2.3.4" linecode="RS_16-3_4" length=0.015287100 units=km
+New "Line.RBT_1017410948" phases=3 bus1="1455387.1.2.3" bus2="5910523.1.2.3" linecode="RS_10_1_3" length=0.017911600 units=km
+New "Line.RBT_1000659417" phases=4 bus1="1414814.1.2.3.4" bus2="3276001.1.2.3.4" linecode="RS_18_3_4" length=0.016204000 units=km
+New "Line.RBT_1017410950" phases=3 bus1="1455387.1.2.3" bus2="5910524.1.2.3" linecode="RS_10_1_3" length=0.019187200 units=km
+New "Line.RBT_1017410952" phases=3 bus1="1455387.1.2.3" bus2="5910525.1.2.3" linecode="RS_10_1_3" length=0.018211900 units=km
+New "Line.RBT_1000659716" phases=4 bus1="1527905.1.2.3.4" bus2="3276300.1.2.3.4" linecode="RS_18_3_4" length=0.018293500 units=km
+New "Line.RBT_1000658284" phases=4 bus1="1474280.1.2.3.4" bus2="3274868.1.2.3.4" linecode="RS_16-3_4" length=0.010435000 units=km
+New "Line.RBT_1000658236" phases=4 bus1="1513023.1.2.3.4" bus2="3274820.1.2.3.4" linecode="RS_18_3_4" length=0.010724200 units=km
+New "Line.RBT_1000658240" phases=4 bus1="1233361.1.2.3.4" bus2="3274824.1.2.3.4" linecode="RS_18_3_4" length=0.011690400 units=km
+New "Line.RBT_1017441386" phases=3 bus1="1463597.1.2.3" bus2="5925742.1.2.3" linecode="RS_10_1_3" length=0.023666900 units=km
+New "Line.RBT_1017441388" phases=3 bus1="1463597.1.2.3" bus2="5925743.1.2.3" linecode="RS_10_1_3" length=0.024498500 units=km
+New "Line.RBT_1000658252" phases=4 bus1="1437503.1.2.3.4" bus2="3274836.1.2.3.4" linecode="RS_18_3_4" length=0.011951300 units=km
+New "Line.RBT_1017441390" phases=3 bus1="1463597.1.2.3" bus2="5925744.1.2.3" linecode="RS_10_1_3" length=0.022166000 units=km
+New "Line.RBT_1017441392" phases=3 bus1="1463597.1.2.3" bus2="5925745.1.2.3" linecode="RS_10_1_3" length=0.022105900 units=km
+New "Line.RBT_1017441394" phases=3 bus1="1463597.1.2.3" bus2="5925746.1.2.3" linecode="RS_10_1_3" length=0.025105900 units=km
+New "Line.RBT_1000658227" phases=4 bus1="1310253.1.2.3.4" bus2="3274811.1.2.3.4" linecode="RS_18_3_4" length=0.010487500 units=km
+New "Line.RBT_1000658228" phases=4 bus1="1231948.1.2.3.4" bus2="3274812.1.2.3.4" linecode="RS_18_3_4" length=0.009656200 units=km
+New "Line.RBT_1000691547" phases=4 bus1="6072280.1.2.3.4" bus2="3308131.1.2.3.4" linecode="RS_27_3_4" length=0.017587800 units=km
+New "Line.RBT_1000758519" phases=2 bus1="1256126.2.4" bus2="3375103.2.4" linecode="RS_8_1_2" length=0.019064100 units=km
+New "Line.RBT_1017341509" phases=3 bus1="1219391.1.2.3" bus2="5875836.1.2.3" linecode="RS_10_1_3" length=0.022391700 units=km
+New "Line.RBT_1017409690" phases=3 bus1="1532537.1.2.3" bus2="5909894.1.2.3" linecode="RS_10_1_3" length=0.037809500 units=km
+New "Line.RBT_1017409692" phases=3 bus1="1532537.1.2.3" bus2="5909895.1.2.3" linecode="RS_10_1_3" length=0.039315400 units=km
+New "Line.RBT_1017409694" phases=1 bus1="1532537.2" bus2="5909896.2" linecode="RS_10_1_1" length=0.036880700 units=km
+New "Line.RBT_1017409696" phases=3 bus1="1532537.1.2.3" bus2="5909897.1.2.3" linecode="RS_10_1_3" length=0.037818200 units=km
+New "Line.RBT_1000854945" phases=2 bus1="2722707.1.4" bus2="3471529.1.4" linecode="RS_1-10-1_2" length=0.010416200 units=km
+New "Line.RBT_1000851543" phases=2 bus1="1635057.1.4" bus2="3468127.1.4" linecode="RS_1-10-1_2" length=0.008706400 units=km
+New "Line.RBT_1000851547" phases=2 bus1="1256126.1.4" bus2="3468131.1.4" linecode="RS_1-10-1_2" length=0.013934400 units=km
+New "Line.RBT_1017251249" phases=3 bus1="1255815.1.2.3" bus2="5830706.1.2.3" linecode="RS_10_1_3" length=0.021953200 units=km
+New "Line.RBT_1017251251" phases=3 bus1="1255815.1.2.3" bus2="5830707.1.2.3" linecode="RS_10_1_3" length=0.022045100 units=km
+New "Line.RBT_1017251253" phases=3 bus1="1255815.1.2.3" bus2="5830708.1.2.3" linecode="RS_10_1_3" length=0.023250400 units=km
+New "Line.RBT_1017251257" phases=3 bus1="1255815.1.2.3" bus2="5830710.1.2.3" linecode="RS_10_1_3" length=0.022805800 units=km
+New "Line.RBT_1017251241" phases=3 bus1="1255815.1.2.3" bus2="5830702.1.2.3" linecode="RS_10_1_3" length=0.022836100 units=km
+New "Line.RBT_1017251243" phases=3 bus1="1255815.1.2.3" bus2="5830703.1.2.3" linecode="RS_10_1_3" length=0.022197200 units=km
+New "Line.RBT_1017251247" phases=3 bus1="1255815.1.2.3" bus2="5830705.1.2.3" linecode="RS_10_1_3" length=0.021823600 units=km
+New "Line.RBT_1017251259" phases=3 bus1="1255815.1.2.3" bus2="5830711.1.2.3" linecode="RS_10_1_3" length=0.021929200 units=km
+New "Line.RBT_1017251261" phases=3 bus1="1255815.1.2.3" bus2="5830712.1.2.3" linecode="RS_10_1_3" length=0.021805900 units=km
+New "Line.RBT_1017251263" phases=3 bus1="1255815.1.2.3" bus2="5830713.1.2.3" linecode="RS_10_1_3" length=0.021418500 units=km
+New "Line.RBT_1017251265" phases=3 bus1="1255815.1.2.3" bus2="5830714.1.2.3" linecode="RS_10_1_3" length=0.021937900 units=km
+New "Line.RBT_1017251267" phases=3 bus1="1255815.1.2.3" bus2="5830715.1.2.3" linecode="RS_10_1_3" length=0.024061200 units=km
+New "Line.RBT_1000867452" phases=2 bus1="1358357.1.4" bus2="3484036.1.4" linecode="RS_1-10-1_2" length=0.019765300 units=km
+New "Line.RBT_1000947131" phases=3 bus1="1491787.1.2.4" bus2="3563715.1.2.4" linecode="RS_1-10-2_3" length=0.091573500 units=km
+New "Line.RBT_1000956492" phases=3 bus1="1296571.1.2.4" bus2="3573076.1.2.4" linecode="RS_1-10-2_3" length=0.019032400 units=km
+New "Line.RBT_1000963229" phases=3 bus1="1623921.1.2.4" bus2="3579813.1.2.4" linecode="RS_1-10-2_3" length=0.165755100 units=km
+New "Line.RBT_1000962654" phases=3 bus1="1468826.1.2.4" bus2="3579238.1.2.4" linecode="RS_1-10-2_3" length=0.014107100 units=km
+New "Line.RBT_1000960055" phases=3 bus1="1594431.1.2.4" bus2="3576639.1.2.4" linecode="RS_1-10-2_3" length=0.034283800 units=km
+New "Line.RBT_1000963350" phases=3 bus1="1450699.1.2.4" bus2="3579934.1.2.4" linecode="RS_1-10-2_3" length=0.015354300 units=km
+New "Line.RBT_1001028495" phases=4 bus1="1595410.1.2.3.4" bus2="3645079.1.2.3.4" linecode="RS_1-10-3_4" length=0.006406400 units=km
+New "Line.RBT_1000958406" phases=3 bus1="1350027.1.2.4" bus2="3574990.1.2.4" linecode="RS_1-10-2_3" length=0.036117500 units=km
+New "Line.RBT_1017393025" phases=3 bus1="1460703.1.2.3" bus2="5901594.1.2.3" linecode="RS_10_1_3" length=0.019626200 units=km
+New "Line.RBT_1000957723" phases=3 bus1="1255147.1.2.4" bus2="3574307.1.2.4" linecode="RS_1-10-2_3" length=0.036699000 units=km
+New "Line.RBT_1000935647" phases=3 bus1="1387576.1.2.4" bus2="3552231.1.2.4" linecode="RS_1-10-2_3" length=0.034386000 units=km
+New "Line.RBT_1000953867" phases=3 bus1="1255147.1.2.4" bus2="3570451.1.2.4" linecode="RS_1-10-2_3" length=0.066733400 units=km
+New "Line.RBT_1001075014" phases=4 bus1="1513023.1.2.3.4" bus2="3691598.1.2.3.4" linecode="RS_1-10-3_4" length=0.006972900 units=km
+New "Line.RBT_1001068947" phases=4 bus1="1226351.1.2.3.4" bus2="3685531.1.2.3.4" linecode="RS_1-10-3_4" length=0.015095200 units=km
+New "Line.RBT_1001072893" phases=4 bus1="2940655.1.2.3.4" bus2="3689477.1.2.3.4" linecode="RS_1-10-3_4" length=0.010781400 units=km
+New "Line.RBT_1001072817" phases=4 bus1="1823757.1.2.3.4" bus2="3689401.1.2.3.4" linecode="RS_1-10-3_4" length=0.003597700 units=km
+New "Line.RBT_1017459916" phases=3 bus1="1480894.1.2.3" bus2="5935007.1.2.3" linecode="RS_10_1_3" length=0.027738400 units=km
+New "Line.RBT_1001112210" phases=4 bus1="2979972.1.2.3.4" bus2="3728794.1.2.3.4" linecode="RS_1-10-3_4" length=0.057860200 units=km
+New "Line.RBT_1001108876" phases=4 bus1="2976638.1.2.3.4" bus2="3725460.1.2.3.4" linecode="RS_1-10-3_4" length=0.049572800 units=km
+New "Line.RBT_1001108877" phases=4 bus1="2976638.1.2.3.4" bus2="3725461.1.2.3.4" linecode="RS_1-10-3_4" length=0.051995900 units=km
+New "Line.RBT_1017410954" phases=3 bus1="1455387.1.2.3" bus2="5910526.1.2.3" linecode="RS_10_1_3" length=0.017446300 units=km
+New "Line.RBT_1017410956" phases=3 bus1="1455387.1.2.3" bus2="5910527.1.2.3" linecode="RS_10_1_3" length=0.019666400 units=km
+New "Line.RBT_1017410958" phases=3 bus1="1455387.1.2.3" bus2="5910528.1.2.3" linecode="RS_10_1_3" length=0.019569400 units=km
+New "Line.RBT_1017410960" phases=3 bus1="1455387.1.2.3" bus2="5910529.1.2.3" linecode="RS_10_1_3" length=0.017911300 units=km
+New "Line.RBT_1017410962" phases=3 bus1="1455387.1.2.3" bus2="5910530.1.2.3" linecode="RS_10_1_3" length=0.018293300 units=km
+New "Line.RBT_1001113287" phases=4 bus1="2981049.1.2.3.4" bus2="3729871.1.2.3.4" linecode="RS_1-10-3_4" length=0.000998800 units=km
+New "Line.RBT_1001002151" phases=4 bus1="2869913.1.2.3.4" bus2="3618735.1.2.3.4" linecode="RS_1-10-3_4" length=0.003000000 units=km
+New "Line.RBT_1001002157" phases=4 bus1="1433037.1.2.3.4" bus2="3618741.1.2.3.4" linecode="RS_1-10-3_4" length=0.003000000 units=km
+New "Line.RBT_1001002938" phases=4 bus1="1343390.1.2.3.4" bus2="3619522.1.2.3.4" linecode="RS_1-10-3_4" length=0.003433600 units=km
+New "Line.RBT_1001002939" phases=4 bus1="1218748.1.2.3.4" bus2="3619523.1.2.3.4" linecode="RS_1-10-3_4" length=0.005998600 units=km
+New "Line.RBT_1001117021" phases=4 bus1="2984783.1.2.3.4" bus2="3733605.1.2.3.4" linecode="RS_1-10-3_4" length=0.030995600 units=km
+New "Line.RBT_1001113456" phases=4 bus1="1496632.1.2.3.4" bus2="3730040.1.2.3.4" linecode="RS_1-10-3_4" length=0.035002700 units=km
+New "Line.RBT_1001113463" phases=4 bus1="6304322.1.2.3.4" bus2="3730047.1.2.3.4" linecode="RS_1-10-3_4" length=0.018574300 units=km
+New "Line.RBT_1001113343" phases=4 bus1="2981105.1.2.3.4" bus2="3729927.1.2.3.4" linecode="RS_1-10-3_4" length=0.013014900 units=km
+New "Line.RBT_1001102279" phases=4 bus1="1294650.1.2.3.4" bus2="3718863.1.2.3.4" linecode="RS_1-10-3_4" length=0.018396200 units=km
+New "Line.RBT_1001112798" phases=4 bus1="2980560.1.2.3.4" bus2="3729382.1.2.3.4" linecode="RS_1-10-3_4" length=0.027890400 units=km
+New "Line.RBT_1001113389" phases=4 bus1="1461765.1.2.3.4" bus2="3729973.1.2.3.4" linecode="RS_1-10-3_4" length=0.005575400 units=km
+New "Line.RBT_1001111272" phases=4 bus1="2979034.1.2.3.4" bus2="3727856.1.2.3.4" linecode="RS_1-10-3_4" length=0.013945100 units=km
+New "Line.RBT_1001104481" phases=4 bus1="1427199.1.2.3.4" bus2="3721065.1.2.3.4" linecode="RS_1-10-3_4" length=0.007133100 units=km
+New "Line.RBT_1001083830" phases=4 bus1="1251775.1.2.3.4" bus2="3700414.1.2.3.4" linecode="RS_1-10-3_4" length=0.058572500 units=km
+New "Line.RBT_1001077654" phases=4 bus1="1835916.1.2.3.4" bus2="3694238.1.2.3.4" linecode="RS_1-10-3_4" length=0.009680500 units=km
+New "Line.RBT_1001157697" phases=4 bus1="1289436.1.2.3.4" bus2="3774281.1.2.3.4" linecode="RS_1-10-3_4" length=0.049868100 units=km
+New "Line.RBT_1017343423" phases=3 bus1="1343884.1.2.3" bus2="5876793.1.2.3" linecode="RS_10_1_3" length=0.006846600 units=km
+New "Line.RBT_1001158913" phases=3 bus1="1422324.2.3.4" bus2="3775497.2.3.4" linecode="RS_1-16-2_3" length=0.015001200 units=km
+New "Line.RBT_1017343425" phases=3 bus1="1343884.1.2.3" bus2="5876794.1.2.3" linecode="RS_10_1_3" length=0.008019900 units=km
+New "Line.RBT_1017343427" phases=3 bus1="1343884.1.2.3" bus2="5876795.1.2.3" linecode="RS_10_1_3" length=0.009030100 units=km
+New "Line.RBT_1017343429" phases=3 bus1="1343884.1.2.3" bus2="5876796.1.2.3" linecode="RS_10_1_3" length=0.006543900 units=km
+New "Line.RBT_1017343431" phases=3 bus1="1343884.1.2.3" bus2="5876797.1.2.3" linecode="RS_10_1_3" length=0.008792900 units=km
+New "Line.RBT_1017343441" phases=3 bus1="1343884.1.2.3" bus2="5876802.1.2.3" linecode="RS_10_1_3" length=0.008927400 units=km
+New "Line.RBT_1017343445" phases=3 bus1="1343884.1.2.3" bus2="5876804.1.2.3" linecode="RS_10_1_3" length=0.006446300 units=km
+New "Line.RBT_1017343443" phases=3 bus1="1343884.1.2.3" bus2="5876803.1.2.3" linecode="RS_10_1_3" length=0.009848000 units=km
+New "Line.RBT_1017343447" phases=3 bus1="1343884.1.2.3" bus2="5876805.1.2.3" linecode="RS_10_1_3" length=0.007757600 units=km
+New "Line.RBT_1017343449" phases=3 bus1="1343884.1.2.3" bus2="5876806.1.2.3" linecode="RS_10_1_3" length=0.011610600 units=km
+New "Line.RBT_1017343469" phases=3 bus1="1343884.1.2.3" bus2="5876816.1.2.3" linecode="RS_10_1_3" length=0.008778400 units=km
+New "Line.RBT_1017343471" phases=3 bus1="1343884.1.2.3" bus2="5876817.1.2.3" linecode="RS_10_1_3" length=0.003671200 units=km
+New "Line.RBT_1017343461" phases=3 bus1="1343884.1.2.3" bus2="5876812.1.2.3" linecode="RS_10_1_3" length=0.009309300 units=km
+New "Line.RBT_1017343463" phases=3 bus1="1343884.1.2.3" bus2="5876813.1.2.3" linecode="RS_10_1_3" length=0.007868000 units=km
+New "Line.RBT_1017343465" phases=3 bus1="1343884.1.2.3" bus2="5876814.1.2.3" linecode="RS_10_1_3" length=0.013958500 units=km
+New "Line.RBT_1017343467" phases=3 bus1="1343884.1.2.3" bus2="5876815.1.2.3" linecode="RS_10_1_3" length=0.008649200 units=km
+New "Line.RBT_1001148331" phases=4 bus1="1582338.1.2.3.4" bus2="3764915.1.2.3.4" linecode="RS_1-10-3_4" length=0.015647200 units=km
+New "Line.RBT_1017343433" phases=3 bus1="1343884.1.2.3" bus2="5876798.1.2.3" linecode="RS_10_1_3" length=0.009480600 units=km
+New "Line.RBT_1017343435" phases=3 bus1="1343884.1.2.3" bus2="5876799.1.2.3" linecode="RS_10_1_3" length=0.005853800 units=km
+New "Line.RBT_1017343437" phases=3 bus1="1343884.1.2.3" bus2="5876800.1.2.3" linecode="RS_10_1_3" length=0.008718700 units=km
+New "Line.RBT_1001150585" phases=4 bus1="1582338.1.2.3.4" bus2="3767169.1.2.3.4" linecode="RS_1-10-3_4" length=0.019413700 units=km
+New "Line.RBT_1001148129" phases=4 bus1="1226351.1.2.3.4" bus2="3764713.1.2.3.4" linecode="RS_1-10-3_4" length=0.020507000 units=km
+New "Line.RBT_1017343439" phases=3 bus1="1343884.1.2.3" bus2="5876801.1.2.3" linecode="RS_10_1_3" length=0.006846600 units=km
+New "Line.RBT_1001155773" phases=4 bus1="1516427.1.2.3.4" bus2="3772357.1.2.3.4" linecode="RS_1-10-3_4" length=0.079562300 units=km
+New "Line.RBT_1017343451" phases=3 bus1="1343884.1.2.3" bus2="5876807.1.2.3" linecode="RS_10_1_3" length=0.007314200 units=km
+New "Line.RBT_1017343453" phases=3 bus1="1343884.1.2.3" bus2="5876808.1.2.3" linecode="RS_10_1_3" length=0.009045600 units=km
+New "Line.RBT_1017343455" phases=3 bus1="1343884.1.2.3" bus2="5876809.1.2.3" linecode="RS_10_1_3" length=0.005729900 units=km
+New "Line.RBT_1017343457" phases=3 bus1="1343884.1.2.3" bus2="5876810.1.2.3" linecode="RS_10_1_3" length=0.008796700 units=km
+New "Line.RBT_1017343459" phases=3 bus1="1343884.1.2.3" bus2="5876811.1.2.3" linecode="RS_10_1_3" length=0.009242900 units=km
+New "Line.RBT_1001157793" phases=4 bus1="1281012.1.2.3.4" bus2="3774377.1.2.3.4" linecode="RS_1-10-3_4" length=0.070446600 units=km
+New "Line.RBT_1001154965" phases=4 bus1="1516427.1.2.3.4" bus2="3771549.1.2.3.4" linecode="RS_1-10-3_4" length=0.064481800 units=km
+New "Line.RBT_1001087537" phases=4 bus1="1228501.1.2.3.4" bus2="3704121.1.2.3.4" linecode="RS_1-10-3_4" length=0.009800400 units=km
+New "Line.RBT_1017393845" phases=3 bus1="1461765.1.2.3" bus2="5902004.1.2.3" linecode="RS_10_1_3" length=0.002793000 units=km
+New "Line.RBT_1017393847" phases=3 bus1="1461765.1.2.3" bus2="5902005.1.2.3" linecode="RS_10_1_3" length=0.007174300 units=km
+New "Line.RBT_1017393849" phases=2 bus1="1461765.2.4" bus2="5902006.2.4" linecode="RS_10_1_2" length=0.012450800 units=km
+New "Line.RBT_1001096636" phases=4 bus1="1497902.1.2.3.4" bus2="3713220.1.2.3.4" linecode="RS_1-10-3_4" length=0.006263300 units=km
+New "Line.RBT_1017393835" phases=3 bus1="1255017.1.2.3" bus2="5901999.1.2.3" linecode="RS_10_1_3" length=0.014557700 units=km
+New "Line.RBT_1001090041" phases=4 bus1="1383062.1.2.3.4" bus2="3706625.1.2.3.4" linecode="RS_1-10-3_4" length=0.008396800 units=km
+New "Line.RBT_1017410916" phases=3 bus1="1455387.1.2.3" bus2="5910507.1.2.3" linecode="RS_10_1_3" length=0.018334700 units=km
+New "Line.RBT_1017410918" phases=3 bus1="1455387.1.2.3" bus2="5910508.1.2.3" linecode="RS_10_1_3" length=0.019801300 units=km
+New "Line.RBT_1017410920" phases=3 bus1="1455387.1.2.3" bus2="5910509.1.2.3" linecode="RS_10_1_3" length=0.018091000 units=km
+New "Line.RBT_1017410922" phases=3 bus1="1455387.1.2.3" bus2="5910510.1.2.3" linecode="RS_10_1_3" length=0.019384100 units=km
+New "Line.RBT_1017410924" phases=3 bus1="1455387.1.2.3" bus2="5910511.1.2.3" linecode="RS_10_1_3" length=0.021609000 units=km
+New "Line.RBT_1017410926" phases=3 bus1="1455387.1.2.3" bus2="5910512.1.2.3" linecode="RS_10_1_3" length=0.018904300 units=km
+New "Line.RBT_1017410928" phases=3 bus1="1455387.1.2.3" bus2="5910513.1.2.3" linecode="RS_10_1_3" length=0.018597700 units=km
+New "Line.RBT_1001187402" phases=4 bus1="1255815.1.2.3.4" bus2="3803986.1.2.3.4" linecode="RS_1-10-3_4" length=0.013761800 units=km
+New "Line.RBT_1017410870" phases=3 bus1="1455387.1.2.3" bus2="5910484.1.2.3" linecode="RS_10_1_3" length=0.017284200 units=km
+New "Line.RBT_1017410872" phases=3 bus1="1455387.1.2.3" bus2="5910485.1.2.3" linecode="RS_10_1_3" length=0.018928900 units=km
+New "Line.RBT_1017410874" phases=3 bus1="1455387.1.2.3" bus2="5910486.1.2.3" linecode="RS_10_1_3" length=0.019978200 units=km
+New "Line.RBT_1017410876" phases=3 bus1="1455387.1.2.3" bus2="5910487.1.2.3" linecode="RS_10_1_3" length=0.018204700 units=km
+New "Line.RBT_1017410878" phases=3 bus1="1455387.1.2.3" bus2="5910488.1.2.3" linecode="RS_10_1_3" length=0.019272400 units=km
+New "Line.RBT_1017410880" phases=3 bus1="1455387.1.2.3" bus2="5910489.1.2.3" linecode="RS_10_1_3" length=0.019221200 units=km
+New "Line.RBT_1017410882" phases=3 bus1="1455387.1.2.3" bus2="5910490.1.2.3" linecode="RS_10_1_3" length=0.018643800 units=km
+New "Line.RBT_1001178191" phases=4 bus1="1572104.1.2.3.4" bus2="3794775.1.2.3.4" linecode="RS_1-10-3_4" length=0.017763000 units=km
+New "Line.RBT_1001181483" phases=4 bus1="1265306.1.2.3.4" bus2="3798067.1.2.3.4" linecode="RS_1-16-3_4" length=0.058441400 units=km
+New "Line.RBT_1001181485" phases=4 bus1="1536804.1.2.3.4" bus2="3798069.1.2.3.4" linecode="RS_1-16-3_4" length=0.027184800 units=km
+New "Line.RBT_1017410860" phases=3 bus1="1455387.1.2.3" bus2="5910479.1.2.3" linecode="RS_10_1_3" length=0.019619800 units=km
+New "Line.RBT_1017410862" phases=3 bus1="1455387.1.2.3" bus2="5910480.1.2.3" linecode="RS_10_1_3" length=0.018253100 units=km
+New "Line.RBT_1017410864" phases=3 bus1="1455387.1.2.3" bus2="5910481.1.2.3" linecode="RS_10_1_3" length=0.017696600 units=km
+New "Line.RBT_1017410866" phases=3 bus1="1455387.1.2.3" bus2="5910482.1.2.3" linecode="RS_10_1_3" length=0.017321200 units=km
+New "Line.RBT_1017410868" phases=3 bus1="1455387.1.2.3" bus2="5910483.1.2.3" linecode="RS_10_1_3" length=0.017765600 units=km
+New "Line.RBT_1017410930" phases=3 bus1="1455387.1.2.3" bus2="5910514.1.2.3" linecode="RS_10_1_3" length=0.017730300 units=km
+New "Line.RBT_1017410932" phases=3 bus1="1455387.1.2.3" bus2="5910515.1.2.3" linecode="RS_10_1_3" length=0.019455400 units=km
+New "Line.RBT_1017410934" phases=3 bus1="1455387.1.2.3" bus2="5910516.1.2.3" linecode="RS_10_1_3" length=0.017767500 units=km
+New "Line.RBT_1017410936" phases=3 bus1="1455387.1.2.3" bus2="5910517.1.2.3" linecode="RS_10_1_3" length=0.018185900 units=km
+New "Line.RBT_1017410938" phases=3 bus1="1455387.1.2.3" bus2="5910518.1.2.3" linecode="RS_10_1_3" length=0.017192300 units=km
+New "Line.RBT_1017410904" phases=3 bus1="1455387.1.2.3" bus2="5910501.1.2.3" linecode="RS_10_1_3" length=0.018278800 units=km
+New "Line.RBT_1017410906" phases=3 bus1="1455387.1.2.3" bus2="5910502.1.2.3" linecode="RS_10_1_3" length=0.018321000 units=km
+New "Line.RBT_1017410908" phases=3 bus1="1455387.1.2.3" bus2="5910503.1.2.3" linecode="RS_10_1_3" length=0.017151400 units=km
+New "Line.RBT_1017410910" phases=3 bus1="1455387.1.2.3" bus2="5910504.1.2.3" linecode="RS_10_1_3" length=0.019266200 units=km
+New "Line.RBT_1017410912" phases=3 bus1="1455387.1.2.3" bus2="5910505.1.2.3" linecode="RS_10_1_3" length=0.019067800 units=km
+New "Line.RBT_1017410914" phases=3 bus1="1455387.1.2.3" bus2="5910506.1.2.3" linecode="RS_10_1_3" length=0.018932000 units=km
+New "Line.RBT_1017441460" phases=3 bus1="1463597.1.2.3" bus2="5925779.1.2.3" linecode="RS_10_1_3" length=0.022960400 units=km
+New "Line.RBT_1017441462" phases=3 bus1="1463597.1.2.3" bus2="5925780.1.2.3" linecode="RS_10_1_3" length=0.027023000 units=km
+New "Line.RBT_1017410886" phases=3 bus1="1455387.1.2.3" bus2="5910492.1.2.3" linecode="RS_10_1_3" length=0.016825300 units=km
+New "Line.RBT_1017410888" phases=3 bus1="1455387.1.2.3" bus2="5910493.1.2.3" linecode="RS_10_1_3" length=0.017223500 units=km
+New "Line.RBT_1017410890" phases=3 bus1="1455387.1.2.3" bus2="5910494.1.2.3" linecode="RS_10_1_3" length=0.020104300 units=km
+New "Line.RBT_1017410892" phases=3 bus1="1455387.1.2.3" bus2="5910495.1.2.3" linecode="RS_10_1_3" length=0.019613500 units=km
+New "Line.RBT_1017410894" phases=3 bus1="1455387.1.2.3" bus2="5910496.1.2.3" linecode="RS_10_1_3" length=0.017333000 units=km
+New "Line.RBT_1017410896" phases=3 bus1="1455387.1.2.3" bus2="5910497.1.2.3" linecode="RS_10_1_3" length=0.021058700 units=km
+New "Line.RBT_1017410898" phases=3 bus1="1455387.1.2.3" bus2="5910498.1.2.3" linecode="RS_10_1_3" length=0.018868700 units=km
+New "Line.RBT_1017410900" phases=3 bus1="1455387.1.2.3" bus2="5910499.1.2.3" linecode="RS_10_1_3" length=0.018531800 units=km
+New "Line.RBT_1017410902" phases=3 bus1="1455387.1.2.3" bus2="5910500.1.2.3" linecode="RS_10_1_3" length=0.019484400 units=km
+New "Line.RBT_1001123719" phases=4 bus1="1228713.1.2.3.4" bus2="3740303.1.2.3.4" linecode="RS_1-10-3_4" length=0.021221900 units=km
+New "Line.RBT_1017441414" phases=3 bus1="1463597.1.2.3" bus2="5925756.1.2.3" linecode="RS_10_1_3" length=0.024654800 units=km
+New "Line.RBT_1017441416" phases=3 bus1="1463597.1.2.3" bus2="5925757.1.2.3" linecode="RS_10_1_3" length=0.024365300 units=km
+New "Line.RBT_1017441418" phases=3 bus1="1463597.1.2.3" bus2="5925758.1.2.3" linecode="RS_10_1_3" length=0.025651600 units=km
+New "Line.RBT_1001138499" phases=4 bus1="1321660.1.2.3.4" bus2="3755083.1.2.3.4" linecode="RS_1-10-3_4" length=0.012711800 units=km
+New "Line.RBT_1017441420" phases=3 bus1="1463597.1.2.3" bus2="5925759.1.2.3" linecode="RS_10_1_3" length=0.024465000 units=km
+New "Line.RBT_1017441422" phases=3 bus1="1463597.1.2.3" bus2="5925760.1.2.3" linecode="RS_10_1_3" length=0.024181400 units=km
+New "Line.RBT_1017441424" phases=3 bus1="1463597.1.2.3" bus2="5925761.1.2.3" linecode="RS_10_1_3" length=0.021922200 units=km
+New "Line.RBT_1001135796" phases=4 bus1="1479913.1.2.3.4" bus2="3752380.1.2.3.4" linecode="RS_1-10-3_4" length=0.020552900 units=km
+New "Line.RBT_1001134977" phases=4 bus1="1368702.1.2.3.4" bus2="3751561.1.2.3.4" linecode="RS_1-10-3_4" length=0.016673100 units=km
+New "Line.RBT_1001168574" phases=4 bus1="1712787.1.2.3.4" bus2="3785158.1.2.3.4" linecode="RS_1-10-3_4" length=0.040149900 units=km
+New "Line.RBT_1017441396" phases=3 bus1="1463597.1.2.3" bus2="5925747.1.2.3" linecode="RS_10_1_3" length=0.023148900 units=km
+New "Line.RBT_1017441398" phases=3 bus1="1463597.1.2.3" bus2="5925748.1.2.3" linecode="RS_10_1_3" length=0.024702600 units=km
+New "Line.RBT_1017441406" phases=3 bus1="1463597.1.2.3" bus2="5925752.1.2.3" linecode="RS_10_1_3" length=0.026392400 units=km
+New "Line.RBT_1017441408" phases=3 bus1="1463597.1.2.3" bus2="5925753.1.2.3" linecode="RS_10_1_3" length=0.026771900 units=km
+New "Line.RBT_1017441400" phases=3 bus1="1463597.1.2.3" bus2="5925749.1.2.3" linecode="RS_10_1_3" length=0.028711400 units=km
+New "Line.RBT_1017441402" phases=3 bus1="1463597.1.2.3" bus2="5925750.1.2.3" linecode="RS_10_1_3" length=0.022253400 units=km
+New "Line.RBT_1017441404" phases=3 bus1="1463597.1.2.3" bus2="5925751.1.2.3" linecode="RS_10_1_3" length=0.025374100 units=km
+New "Line.RBT_1017441410" phases=3 bus1="1463597.1.2.3" bus2="5925754.1.2.3" linecode="RS_10_1_3" length=0.024415200 units=km
+New "Line.RBT_1001178094" phases=4 bus1="1595410.1.2.3.4" bus2="3794678.1.2.3.4" linecode="RS_1-16-3_4" length=0.015360600 units=km
+New "Line.RBT_1001178101" phases=4 bus1="1244143.1.2.3.4" bus2="3794685.1.2.3.4" linecode="RS_1-16-3_4" length=0.019463900 units=km
+New "Line.RBT_1001178103" phases=4 bus1="1244143.1.2.3.4" bus2="3794687.1.2.3.4" linecode="RS_1-16-3_4" length=0.028854300 units=km
+New "Line.RBT_1017410964" phases=3 bus1="1455387.1.2.3" bus2="5910531.1.2.3" linecode="RS_10_1_3" length=0.019198900 units=km
+New "Line.RBT_1001183535" phases=4 bus1="1433194.1.2.3.4" bus2="3800119.1.2.3.4" linecode="RS_1-16-3_4" length=0.009749900 units=km
+New "Line.RBT_1001183536" phases=4 bus1="1228713.1.2.3.4" bus2="3800120.1.2.3.4" linecode="RS_1-16-3_4" length=0.017669100 units=km
+New "Line.RBT_1001183539" phases=4 bus1="1452010.1.2.3.4" bus2="3800123.1.2.3.4" linecode="RS_1-16-3_4" length=0.015757100 units=km
+New "Line.RBT_1017410966" phases=3 bus1="1455387.1.2.3" bus2="5910532.1.2.3" linecode="RS_10_1_3" length=0.019788800 units=km
+New "Line.RBT_1001183532" phases=4 bus1="1795636.1.2.3.4" bus2="3800116.1.2.3.4" linecode="RS_1-16-3_4" length=0.013722200 units=km
+New "Line.RBT_1001183533" phases=4 bus1="1789173.1.2.3.4" bus2="3800117.1.2.3.4" linecode="RS_1-16-3_4" length=0.012254300 units=km
+New "Line.RBT_1001186796" phases=4 bus1="1228501.1.2.3.4" bus2="3803380.1.2.3.4" linecode="RS_1-10-3_4" length=0.006278600 units=km
+New "Line.RBT_1001183534" phases=4 bus1="1481783.1.2.3.4" bus2="3800118.1.2.3.4" linecode="RS_1-16-3_4" length=0.013506500 units=km
+New "Line.RBT_1001189482" phases=4 bus1="1572104.1.2.3.4" bus2="3806066.1.2.3.4" linecode="RS_1-10-3_4" length=0.016763900 units=km
+New "Line.RBT_1001175932" phases=4 bus1="1295004.1.2.3.4" bus2="3792516.1.2.3.4" linecode="RS_1-16-3_4" length=0.012790600 units=km
+New "Line.RBT_1017441450" phases=3 bus1="1463597.1.2.3" bus2="5925774.1.2.3" linecode="RS_10_1_3" length=0.024032000 units=km
+New "Line.RBT_1017441452" phases=3 bus1="1463597.1.2.3" bus2="5925775.1.2.3" linecode="RS_10_1_3" length=0.024876900 units=km
+New "Line.RBT_1017441454" phases=3 bus1="1463597.1.2.3" bus2="5925776.1.2.3" linecode="RS_10_1_3" length=0.021901000 units=km
+New "Line.RBT_1017441456" phases=3 bus1="1463597.1.2.3" bus2="5925777.1.2.3" linecode="RS_10_1_3" length=0.027113500 units=km
+New "Line.RBT_1017441458" phases=3 bus1="1463597.1.2.3" bus2="5925778.1.2.3" linecode="RS_10_1_3" length=0.025435500 units=km
+New "Line.RBT_1001190553" phases=4 bus1="2976638.1.2.3.4" bus2="3807137.1.2.3.4" linecode="RS_1-10-3_4" length=0.045300800 units=km
+New "Line.RBT_1001184188" phases=4 bus1="1399439.1.2.3.4" bus2="3800772.1.2.3.4" linecode="RS_1-16-3_4" length=0.013542600 units=km
+New "Line.RBT_1001184189" phases=4 bus1="1616533.1.2.3.4" bus2="3800773.1.2.3.4" linecode="RS_1-16-3_4" length=0.021565600 units=km
+New "Line.RBT_1001184191" phases=4 bus1="2981049.1.2.3.4" bus2="3800775.1.2.3.4" linecode="RS_1-16-3_4" length=0.014945600 units=km
+New "Line.RBT_1001184194" phases=4 bus1="1233007.1.2.3.4" bus2="3800778.1.2.3.4" linecode="RS_1-16-3_4" length=0.017680300 units=km
+New "Line.RBT_1001188276" phases=4 bus1="1368441.1.2.3.4" bus2="3804860.1.2.3.4" linecode="RS_1-10-3_4" length=0.010967100 units=km
+New "Line.RBT_1001189241" phases=4 bus1="1799983.1.2.3.4" bus2="3805825.1.2.3.4" linecode="RS_1-10-3_4" length=0.013591700 units=km
+New "Line.RBT_1001195536" phases=4 bus1="1582338.1.2.3.4" bus2="3812120.1.2.3.4" linecode="RS_1-10-3_4" length=0.017599800 units=km
+New "Line.RBT_1001193958" phases=4 bus1="6100827.1.2.3.4" bus2="3810542.1.2.3.4" linecode="RS_1-10-3_4" length=0.047968900 units=km
+New "Line.RBT_1001131823" phases=4 bus1="1572104.1.2.3.4" bus2="3748407.1.2.3.4" linecode="RS_1-10-3_4" length=0.015853300 units=km
+New "Line.RBT_1001130898" phases=4 bus1="1228501.1.2.3.4" bus2="3747482.1.2.3.4" linecode="RS_1-10-3_4" length=0.006029300 units=km
+New "Line.RBT_1001201833" phases=4 bus1="3069595.1.2.3.4" bus2="3818417.1.2.3.4" linecode="RS_1-25-3_4" length=0.007275000 units=km
+New "Line.RBT_1018712868" phases=4 bus1="1343884.1.2.3.4" bus2="6035134.1.2.3.4" linecode="RS_1-10-3_4" length=0.008778400 units=km
+New "Line.RBT_1018725213" phases=4 bus1="1582338.1.2.3.4" bus2="6039249.1.2.3.4" linecode="RS_1-10-3_4" length=0.007930900 units=km
+New "Line.RBT_1018702692" phases=Invalid case bus1="1343884.Invalid case" bus2="6031742.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009030100 units=km
+New "Line.RBT_1018729503" phases=4 bus1="2722707.1.2.3.4" bus2="6040679.1.2.3.4" linecode="RS_1-10-3_4" length=0.010416200 units=km
+New "Line.RBT_1018668351" phases=Invalid case bus1="1463597.Invalid case" bus2="6020295.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.025297600 units=km
+New "Line.RBT_1018698621" phases=4 bus1="1399439.1.2.3.4" bus2="6030385.1.2.3.4" linecode="RS_1-10-3_4" length=0.013542600 units=km
+New "Line.RBT_1018710849" phases=4 bus1="1491182.1.2.3.4" bus2="6034461.1.2.3.4" linecode="RS_1-10-3_4" length=0.012052500 units=km
+New "Line.RBT_1018718046" phases=4 bus1="1532537.1.2.3.4" bus2="6036860.1.2.3.4" linecode="RS_1-10-3_4" length=0.037809500 units=km
+New "Line.RBT_1018718049" phases=4 bus1="1273069.1.2.3.4" bus2="6036861.1.2.3.4" linecode="RS_1-10-3_4" length=0.016259700 units=km
+New "Line.RBT_1018703280" phases=4 bus1="1582338.1.2.3.4" bus2="6031938.1.2.3.4" linecode="RS_1-10-3_4" length=0.006195100 units=km
+New "Line.RBT_1018703301" phases=4 bus1="1343884.1.2.3.4" bus2="6031945.1.2.3.4" linecode="RS_1-10-3_4" length=0.008927400 units=km
+New "Line.RBT_1018670031" phases=4 bus1="2981049.1.2.3.4" bus2="6020855.1.2.3.4" linecode="RS_1-10-3_4" length=0.000998800 units=km
+New "Line.RBT_1018647858" phases=4 bus1="1463597.1.2.3.4" bus2="6013464.1.2.3.4" linecode="RS_1-10-3_4" length=0.024566800 units=km
+New "Line.RBT_1018707633" phases=4 bus1="1582338.1.2.3.4" bus2="6033389.1.2.3.4" linecode="RS_1-10-3_4" length=0.005077000 units=km
+New "Line.RBT_1018674189" phases=4 bus1="6072280.1.2.3.4" bus2="6022241.1.2.3.4" linecode="RS_1-10-3_4" length=0.017587800 units=km
+New "Line.RBT_1018686219" phases=Invalid case bus1="1799983.Invalid case" bus2="6026251.Invalid case" linecode="RS_1-16-1_Invalid case" length=0.013591700 units=km
+New "Line.RBT_1018680876" phases=Invalid case bus1="1582338.Invalid case" bus2="6024470.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.005667600 units=km
+New "Line.RBT_1018693119" phases=4 bus1="1243054.1.2.3.4" bus2="6028551.1.2.3.4" linecode="RS_1-10-3_4" length=0.021507300 units=km
+New "Line.RBT_1018665369" phases=4 bus1="1730489.1.2.3.4" bus2="6019301.1.2.3.4" linecode="RS_1-10-3_4" length=0.023064500 units=km
+New "Line.RBT_1018702635" phases=3 bus1="1799983.1.2.4" bus2="6031723.1.2.4" linecode="RS_10_2_3" length=0.013591700 units=km
+New "Line.RBT_1018645716" phases=4 bus1="3069595.1.2.3.4" bus2="6012750.1.2.3.4" linecode="RS_1-10-3_4" length=0.007275000 units=km
+New "Line.RBT_1018713030" phases=4 bus1="1343884.1.2.3.4" bus2="6035188.1.2.3.4" linecode="RS_1-10-3_4" length=0.007757600 units=km
+New "Line.RBT_1018702146" phases=3 bus1="1532537.3.1.4" bus2="6031560.3.1.4" linecode="RS_10_2_3" length=0.036880700 units=km
+New "Line.RBT_1018758449" phases=4 bus1="1582338.1.2.3.4" bus2="6050440.1.2.3.4" linecode="RS_1-10-3_4" length=0.017599800 units=km
+New "Line.RBT_1018625928" phases=4 bus1="2979034.1.2.3.4" bus2="6006154.1.2.3.4" linecode="RS_1-10-3_4" length=0.013945100 units=km
+New "Line.RBT_1018624167" phases=4 bus1="1455387.1.2.3.4" bus2="6005567.1.2.3.4" linecode="RS_1-10-3_4" length=0.018868700 units=km
+New "Line.RBT_1018648215" phases=4 bus1="1536774.1.2.3.4" bus2="6013583.1.2.3.4" linecode="RS_1-10-3_4" length=0.018522100 units=km
+New "Line.RBT_1018744845" phases=4 bus1="2976638.1.2.3.4" bus2="6045793.1.2.3.4" linecode="RS_1-10-3_4" length=0.051995900 units=km
+New "Line.RBT_1018768166" phases=4 bus1="2981049.1.2.3.4" bus2="6053742.1.2.3.4" linecode="RS_1-10-3_4" length=0.000998800 units=km
+New "Line.RBT_1018746057" phases=4 bus1="1226351.1.2.3.4" bus2="6046197.1.2.3.4" linecode="RS_1-10-3_4" length=0.015095200 units=km
+New "Line.RBT_1018779278" phases=2 bus1="1799983.3.4" bus2="6057446.3.4" linecode="RS_1-16-1_2" length=0.013591700 units=km
+New "Line.RBT_1018748388" phases=2 bus1="1514693.2.4" bus2="6046974.2.4" linecode="RS_1-10-3_2" length=0.003958500 units=km
+New "Line.RBT_1018740201" phases=4 bus1="1368702.1.2.3.4" bus2="6044245.1.2.3.4" linecode="RS_1-10-3_4" length=0.016673100 units=km
+New "Line.RBT_1018731618" phases=4 bus1="1455387.1.2.3.4" bus2="6041384.1.2.3.4" linecode="RS_1-10-3_4" length=0.018597700 units=km
+New "Line.RBT_1018748178" phases=4 bus1="1536804.1.2.3.4" bus2="6046904.1.2.3.4" linecode="RS_1-10-3_4" length=0.027184800 units=km
+New "Line.RBT_1018772996" phases=2 bus1="1799983.3.4" bus2="6055352.3.4" linecode="RS_1-16-1_2" length=0.013591700 units=km
+New "Line.RBT_1018776788" phases=4 bus1="1228713.1.2.3.4" bus2="6056616.1.2.3.4" linecode="RS_1-10-3_4" length=0.021222100 units=km
+New "Line.RBT_1018765679" phases=4 bus1="1343884.1.2.3.4" bus2="6052913.1.2.3.4" linecode="RS_1-10-3_4" length=0.009848000 units=km
+New "Line.RBT_1018743891" phases=4 bus1="1383062.1.2.3.4" bus2="6045475.1.2.3.4" linecode="RS_1-10-3_4" length=0.008396800 units=km
+New "Line.RBT_1018786838" phases=Invalid case bus1="1455387.Invalid case" bus2="6059966.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.018185900 units=km
+New "Line.RBT_1018774286" phases=2 bus1="1799983.1.4" bus2="6055782.1.4" linecode="RS_1-16-1_2" length=0.013591700 units=km
+New "Line.RBT_1018780961" phases=4 bus1="1491182.1.2.3.4" bus2="6058007.1.2.3.4" linecode="RS_1-10-3_4" length=0.012052500 units=km
+New "Line.RBT_1018773083" phases=3 bus1="1343884.1.2.4" bus2="6055381.1.2.4" linecode="RS_10_2_3" length=0.008649200 units=km
+New "Line.RBT_1018772816" phases=4 bus1="2980560.1.2.3.4" bus2="6055292.1.2.3.4" linecode="RS_1-10-3_4" length=0.027890400 units=km
+New "Line.RBT_1018773461" phases=4 bus1="1455387.1.2.3.4" bus2="6055507.1.2.3.4" linecode="RS_1-10-3_4" length=0.019978200 units=km
+New "Line.RBT_1018779173" phases=4 bus1="1581075.1.2.3.4" bus2="6057411.1.2.3.4" linecode="RS_1-10-3_4" length=0.014268100 units=km
+New "Line.RBT_1018746744" phases=4 bus1="1581075.1.2.3.4" bus2="6046426.1.2.3.4" linecode="RS_1-10-3_4" length=0.014268100 units=km
+New "Line.RBT_1018748325" phases=Invalid case bus1="1343884.Invalid case" bus2="6046953.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.008649200 units=km
+New "Line.RBT_1001185260" phases=4 bus1="1582338.1.2.3.4" bus2="3801844.1.2.3.4" linecode="RS_1-10-3_4" length=0.015461000 units=km
+New "Line.RBT_1001186482" phases=4 bus1="1226351.1.2.3.4" bus2="3803066.1.2.3.4" linecode="RS_1-10-3_4" length=0.007963700 units=km
+New "Line.RBT_1019067334" phases=Invalid case bus1="1455387.Invalid case" bus2="6162456.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.019619800 units=km
+New "Line.RBT_1019070841" phases=3 bus1="1582338.1.2.4" bus2="6163625.1.2.4" linecode="RS_10_2_3" length=0.007440200 units=km
+New "Line.RBT_1019059960" phases=4 bus1="1255815.1.2.3.4" bus2="6159998.1.2.3.4" linecode="RS_1-10-3_4" length=0.021953200 units=km
+New "Line.RBT_1019057407" phases=4 bus1="1243054.1.2.3.4" bus2="6159147.1.2.3.4" linecode="RS_1-10-3_4" length=0.012844100 units=km
+New "Line.RBT_1019058133" phases=3 bus1="1581075.1.2.4" bus2="6159389.1.2.4" linecode="RS_1-10-3_3" length=0.014268100 units=km
+New "Line.RBT_1019060389" phases=4 bus1="1582338.1.2.3.4" bus2="6160141.1.2.3.4" linecode="RS_1-10-3_4" length=0.007930900 units=km
+New "Line.RBT_1019055046" phases=4 bus1="1581075.1.2.3.4" bus2="6158360.1.2.3.4" linecode="RS_1-10-3_4" length=0.014268100 units=km
+New "Line.RBT_1019074552" phases=Invalid case bus1="1414814.Invalid case" bus2="6164862.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.016204000 units=km
+New "Line.RBT_1019069485" phases=4 bus1="1370002.1.2.3.4" bus2="6163173.1.2.3.4" linecode="RS_1-10-3_4" length=0.031246300 units=km
+New "Line.RBT_1019078632" phases=3 bus1="1343884.1.2.4" bus2="6166222.1.2.4" linecode="RS_10_2_3" length=0.006846600 units=km
+New "Line.RBT_1019058754" phases=4 bus1="1343884.1.2.3.4" bus2="6159596.1.2.3.4" linecode="RS_1-10-3_4" length=0.008792900 units=km
+New "Line.RBT_1019077609" phases=3 bus1="1343884.1.2.4" bus2="6165881.1.2.4" linecode="RS_1-10-3_3" length=0.009030100 units=km
+New "Line.RBT_1019071813" phases=3 bus1="1358357.1.2.4" bus2="6163949.1.2.4" linecode="RS_10_2_3" length=0.019765300 units=km
+New "Line.RBT_1019055172" phases=4 bus1="1343884.1.2.3.4" bus2="6158402.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1019072899" phases=4 bus1="1455387.1.2.3.4" bus2="6164311.1.2.3.4" linecode="RS_1-10-3_4" length=0.018185900 units=km
+New "Line.RBT_1019060008" phases=Invalid case bus1="1228713.Invalid case" bus2="6160014.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.021222100 units=km
+New "Line.RBT_1019084596" phases=4 bus1="1350027.1.2.3.4" bus2="6168210.1.2.3.4" linecode="RS_1-10-3_4" length=0.036117500 units=km
+New "Line.RBT_1019059162" phases=Invalid case bus1="1455387.Invalid case" bus2="6159732.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.016825300 units=km
+New "Line.RBT_1019062498" phases=Invalid case bus1="1582338.Invalid case" bus2="6160844.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.017599800 units=km
+New "Line.RBT_1019075095" phases=3 bus1="1343884.1.2.4" bus2="6165043.1.2.4" linecode="RS_1-10-3_3" length=0.006846600 units=km
+New "Line.RBT_1019052115" phases=4 bus1="1582338.1.2.3.4" bus2="6157383.1.2.3.4" linecode="RS_1-10-3_4" length=0.005770000 units=km
+New "Line.RBT_1019052151" phases=4 bus1="1343884.1.2.3.4" bus2="6157395.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1019077072" phases=4 bus1="1228713.1.2.3.4" bus2="6165702.1.2.3.4" linecode="RS_1-10-3_4" length=0.019894300 units=km
+New "Line.RBT_1019066515" phases=4 bus1="1582338.1.2.3.4" bus2="6162183.1.2.3.4" linecode="RS_1-10-3_4" length=0.005502000 units=km
+New "Line.RBT_1019055847" phases=4 bus1="1455387.1.2.3.4" bus2="6158627.1.2.3.4" linecode="RS_1-10-3_4" length=0.018334700 units=km
+New "Line.RBT_1019048698" phases=4 bus1="1455387.1.2.3.4" bus2="6156244.1.2.3.4" linecode="RS_1-10-3_4" length=0.017333000 units=km
+New "Line.RBT_1019056855" phases=4 bus1="1491182.1.2.3.4" bus2="6158963.1.2.3.4" linecode="RS_1-10-3_4" length=0.012052500 units=km
+New "Line.RBT_1019074096" phases=Invalid case bus1="1582338.Invalid case" bus2="6164710.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.005493300 units=km
+New "Line.RBT_1019068267" phases=4 bus1="1343884.1.2.3.4" bus2="6162767.1.2.3.4" linecode="RS_10_2_4" length=0.007757600 units=km
+New "Line.RBT_1019039656" phases=4 bus1="1455387.1.2.3.4" bus2="6153230.1.2.3.4" linecode="RS_1-10-3_4" length=0.024728900 units=km
+New "Line.RBT_1019005594" phases=4 bus1="1582338.1.2.3.4" bus2="6141876.1.2.3.4" linecode="RS_1-10-3_4" length=0.006499500 units=km
+New "Line.RBT_1019011819" phases=4 bus1="1243054.1.2.3.4" bus2="6143951.1.2.3.4" linecode="RS_1-10-3_4" length=0.021507300 units=km
+New "Line.RBT_1019029861" phases=4 bus1="1230941.1.2.3.4" bus2="6149965.1.2.3.4" linecode="RS_1-10-3_4" length=0.018297100 units=km
+New "Line.RBT_1018997212" phases=4 bus1="1343884.1.2.3.4" bus2="6139082.1.2.3.4" linecode="RS_1-10-3_4" length=0.007757600 units=km
+New "Line.RBT_1019015008" phases=Invalid case bus1="1358357.Invalid case" bus2="6145014.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.019765300 units=km
+New "Line.RBT_1019009899" phases=Invalid case bus1="1455387.Invalid case" bus2="6143311.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.019801300 units=km
+New "Line.RBT_1019017555" phases=4 bus1="1491182.1.2.3.4" bus2="6145863.1.2.3.4" linecode="RS_1-10-3_4" length=0.012052500 units=km
+New "Line.RBT_1019022712" phases=4 bus1="1230941.1.2.3.4" bus2="6147582.1.2.3.4" linecode="RS_1-10-3_4" length=0.018297100 units=km
+New "Line.RBT_1019038321" phases=4 bus1="1795636.1.2.3.4" bus2="6152785.1.2.3.4" linecode="RS_1-10-3_4" length=0.013722200 units=km
+New "Line.RBT_1019038324" phases=4 bus1="1226351.1.2.3.4" bus2="6152786.1.2.3.4" linecode="RS_1-10-3_4" length=0.020507000 units=km
+New "Line.RBT_1019038327" phases=3 bus1="1343884.1.2.4" bus2="6152787.1.2.4" linecode="RS_1-10-3_3" length=0.009242900 units=km
+New "Line.RBT_1019039398" phases=Invalid case bus1="1414814.Invalid case" bus2="6153144.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.016204000 units=km
+New "Line.RBT_1019017999" phases=Invalid case bus1="1343884.Invalid case" bus2="6146011.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.007757600 units=km
+New "Line.RBT_1019008237" phases=4 bus1="1532537.1.2.3.4" bus2="6142757.1.2.3.4" linecode="RS_1-10-3_4" length=0.036880700 units=km
+New "Line.RBT_1019027899" phases=4 bus1="1343884.1.2.3.4" bus2="6149311.1.2.3.4" linecode="RS_1-10-3_4" length=0.008649200 units=km
+New "Line.RBT_1019013913" phases=Invalid case bus1="1273069.Invalid case" bus2="6144649.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.016259700 units=km
+New "Line.RBT_1019039299" phases=4 bus1="1582338.1.2.3.4" bus2="6153111.1.2.3.4" linecode="RS_1-10-3_4" length=0.007901400 units=km
+New "Line.RBT_1019040028" phases=4 bus1="1228713.1.2.3.4" bus2="6153354.1.2.3.4" linecode="RS_1-10-3_4" length=0.022798500 units=km
+New "Line.RBT_1018999315" phases=4 bus1="1343884.1.2.3.4" bus2="6139783.1.2.3.4" linecode="RS_1-10-3_4" length=0.007757600 units=km
+New "Line.RBT_1018999480" phases=Invalid case bus1="1358357.Invalid case" bus2="6139838.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.019765300 units=km
+New "Line.RBT_1019018458" phases=Invalid case bus1="1343884.Invalid case" bus2="6146164.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.013958500 units=km
+New "Line.RBT_1019024083" phases=4 bus1="1532537.1.2.3.4" bus2="6148039.1.2.3.4" linecode="RS_1-10-3_4" length=0.039315400 units=km
+New "Line.RBT_1019024101" phases=Invalid case bus1="1343884.Invalid case" bus2="6148045.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.006846600 units=km
+New "Line.RBT_1019032996" phases=4 bus1="1343884.1.2.3.4" bus2="6151010.1.2.3.4" linecode="RS_1-10-3_4" length=0.007757600 units=km
+New "Line.RBT_1019039116" phases=4 bus1="1582338.1.2.3.4" bus2="6153050.1.2.3.4" linecode="RS_1-10-3_4" length=0.005667600 units=km
+New "Line.RBT_1019018347" phases=4 bus1="1582338.1.2.3.4" bus2="6146127.1.2.3.4" linecode="RS_1-10-3_4" length=0.019413700 units=km
+New "Line.RBT_1019023507" phases=3 bus1="1461765.3.1.4" bus2="6147847.3.1.4" linecode="RS_10_2_3" length=0.007174300 units=km
+New "Line.RBT_1019028901" phases=4 bus1="1230941.1.2.3.4" bus2="6149645.1.2.3.4" linecode="RS_1-10-3_4" length=0.018297100 units=km
+New "Line.RBT_1019029657" phases=4 bus1="1455387.1.2.3.4" bus2="6149897.1.2.3.4" linecode="RS_1-10-3_4" length=0.017911600 units=km
+New "Line.RBT_1019032597" phases=4 bus1="1572104.1.2.3.4" bus2="6150877.1.2.3.4" linecode="RS_1-10-3_4" length=0.015853300 units=km
+New "Line.RBT_1019032135" phases=Invalid case bus1="1532537.Invalid case" bus2="6150723.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.036880700 units=km
+New "Line.RBT_1019005921" phases=4 bus1="1358357.1.2.3.4" bus2="6141985.1.2.3.4" linecode="RS_1-10-3_4" length=0.019765300 units=km
+New "Line.RBT_1019022247" phases=4 bus1="1343884.1.2.3.4" bus2="6147427.1.2.3.4" linecode="RS_1-10-3_4" length=0.008718700 units=km
+New "Line.RBT_1019041996" phases=4 bus1="1455387.1.2.3.4" bus2="6154010.1.2.3.4" linecode="RS_1-10-3_4" length=0.018185900 units=km
+New "Line.RBT_1019000935" phases=4 bus1="1358357.1.2.3.4" bus2="6140323.1.2.3.4" linecode="RS_1-10-3_4" length=0.019765300 units=km
+New "Line.RBT_1019024881" phases=Invalid case bus1="1343884.Invalid case" bus2="6148305.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009242900 units=km
+New "Line.RBT_1019022022" phases=4 bus1="1324019.1.2.3.4" bus2="6147352.1.2.3.4" linecode="RS_1-10-3_4" length=0.017532100 units=km
+New "Line.RBT_1019039185" phases=4 bus1="1532537.1.2.3.4" bus2="6153073.1.2.3.4" linecode="RS_1-10-3_4" length=0.037809500 units=km
+New "Line.RBT_1019003206" phases=4 bus1="1343884.1.2.3.4" bus2="6141080.1.2.3.4" linecode="RS_1-10-3_4" length=0.008792900 units=km
+New "Line.RBT_1019004607" phases=4 bus1="1481783.1.2.3.4" bus2="6141547.1.2.3.4" linecode="RS_1-10-3_4" length=0.013506500 units=km
+New "Line.RBT_1019029009" phases=2 bus1="1256126.1.4" bus2="6149681.1.4" linecode="RS_1-16-1_2" length=0.013934400 units=km
+New "Line.RBT_1019025079" phases=4 bus1="1243054.1.2.3.4" bus2="6148371.1.2.3.4" linecode="RS_1-10-3_4" length=0.012844100 units=km
+New "Line.RBT_1019042764" phases=Invalid case bus1="1532537.Invalid case" bus2="6154266.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037809500 units=km
+New "Line.RBT_1019014081" phases=Invalid case bus1="1343884.Invalid case" bus2="6144705.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009242900 units=km
+New "Line.RBT_1019017483" phases=Invalid case bus1="1343884.Invalid case" bus2="6145839.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.008649200 units=km
+New "Line.RBT_1019020759" phases=Invalid case bus1="1243054.Invalid case" bus2="6146931.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.012844100 units=km
+New "Line.RBT_1018996030" phases=Invalid case bus1="1226351.Invalid case" bus2="6138688.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.021597100 units=km
+New "Line.RBT_1019028466" phases=2 bus1="1595410.3.4" bus2="6149500.3.4" linecode="RS_1-16-1_2" length=0.015360600 units=km
+New "Line.RBT_1018999768" phases=4 bus1="1226351.1.2.3.4" bus2="6139934.1.2.3.4" linecode="RS_1-10-3_4" length=0.015095200 units=km
+New "Line.RBT_1019007247" phases=4 bus1="1455387.1.2.3.4" bus2="6142427.1.2.3.4" linecode="RS_1-10-3_4" length=0.017151400 units=km
+New "Line.RBT_1019023411" phases=4 bus1="1712787.1.2.3.4" bus2="6147815.1.2.3.4" linecode="RS_1-10-3_4" length=0.040149900 units=km
+New "Line.RBT_1019003245" phases=4 bus1="1455387.1.2.3.4" bus2="6141093.1.2.3.4" linecode="RS_1-10-3_4" length=0.018932000 units=km
+New "Line.RBT_1019016598" phases=4 bus1="1343884.1.2.3.4" bus2="6145544.1.2.3.4" linecode="RS_1-10-3_4" length=0.013958500 units=km
+New "Line.RBT_1019120182" phases=4 bus1="1343884.1.2.3.4" bus2="6180072.1.2.3.4" linecode="RS_1-10-3_4" length=0.008649200 units=km
+New "Line.RBT_1019085832" phases=4 bus1="1343884.1.2.3.4" bus2="6168622.1.2.3.4" linecode="RS_1-10-3_4" length=0.007757600 units=km
+New "Line.RBT_1019091373" phases=4 bus1="1455387.1.2.3.4" bus2="6170469.1.2.3.4" linecode="RS_1-10-3_4" length=0.017696600 units=km
+New "Line.RBT_1019117494" phases=4 bus1="1343884.1.2.3.4" bus2="6179176.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1019124451" phases=4 bus1="1343884.1.2.3.4" bus2="6181495.1.2.3.4" linecode="RS_10_2_4" length=0.009030100 units=km
+New "Line.RBT_1019131294" phases=Invalid case bus1="1226351.Invalid case" bus2="6183776.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.018238700 units=km
+New "Line.RBT_1019133589" phases=Invalid case bus1="1343884.Invalid case" bus2="6184541.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.006846600 units=km
+New "Line.RBT_1019094439" phases=4 bus1="1730489.1.2.3.4" bus2="6171491.1.2.3.4" linecode="RS_1-10-3_4" length=0.023064500 units=km
+New "Line.RBT_1019095144" phases=4 bus1="1455387.1.2.3.4" bus2="6171726.1.2.3.4" linecode="RS_1-10-3_4" length=0.018597700 units=km
+New "Line.RBT_1019114476" phases=Invalid case bus1="1343884.Invalid case" bus2="6178170.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009242900 units=km
+New "Line.RBT_1019106424" phases=4 bus1="1712787.1.2.3.4" bus2="6175486.1.2.3.4" linecode="RS_1-10-3_4" length=0.040149900 units=km
+New "Line.RBT_1019129779" phases=3 bus1="1582338.2.3.4" bus2="6183271.2.3.4" linecode="RS_10_2_3" length=0.006645700 units=km
+New "Line.RBT_1019101525" phases=Invalid case bus1="1217041.Invalid case" bus2="6173853.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.008388000 units=km
+New "Line.RBT_1019124283" phases=3 bus1="1463597.1.2.4" bus2="6181439.1.2.4" linecode="RS_1-10-3_3" length=0.025574200 units=km
+New "Line.RBT_1019117758" phases=Invalid case bus1="1226351.Invalid case" bus2="6179264.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.021597100 units=km
+New "Line.RBT_1019093122" phases=4 bus1="1455387.1.2.3.4" bus2="6171052.1.2.3.4" linecode="RS_1-10-3_4" length=0.018928900 units=km
+New "Line.RBT_1019100484" phases=4 bus1="1582338.1.2.3.4" bus2="6173506.1.2.3.4" linecode="RS_1-10-3_4" length=0.015998300 units=km
+New "Line.RBT_1019107588" phases=Invalid case bus1="1343884.Invalid case" bus2="6175874.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.006846600 units=km
+New "Line.RBT_1019126590" phases=Invalid case bus1="1532537.Invalid case" bus2="6182208.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.036880700 units=km
+New "Line.RBT_1019116771" phases=4 bus1="1582338.1.2.3.4" bus2="6178935.1.2.3.4" linecode="RS_1-10-3_4" length=0.005098300 units=km
+New "Line.RBT_1019117557" phases=Invalid case bus1="1324019.Invalid case" bus2="6179197.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.017532100 units=km
+New "Line.RBT_1019097292" phases=4 bus1="1343884.1.2.3.4" bus2="6172442.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1019108389" phases=3 bus1="1343884.3.1.4" bus2="6176141.3.1.4" linecode="RS_10_2_3" length=0.009242900 units=km
+New "Line.RBT_1019113300" phases=Invalid case bus1="1414814.Invalid case" bus2="6177778.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.016204000 units=km
+New "Line.RBT_1019124706" phases=4 bus1="1343884.1.2.3.4" bus2="6181580.1.2.3.4" linecode="RS_1-10-3_4" length=0.008778400 units=km
+New "Line.RBT_1019123563" phases=4 bus1="1463597.1.2.3.4" bus2="6181199.1.2.3.4" linecode="RS_1-10-3_4" length=0.024773900 units=km
+New "Line.RBT_1019116246" phases=Invalid case bus1="1343884.Invalid case" bus2="6178760.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.007757600 units=km
+New "Line.RBT_1019129536" phases=3 bus1="1324019.1.2.4" bus2="6183190.1.2.4" linecode="RS_10_2_3" length=0.017532100 units=km
+New "Line.RBT_1019092987" phases=Invalid case bus1="1343884.Invalid case" bus2="6171007.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009242900 units=km
+New "Line.RBT_1019106475" phases=Invalid case bus1="1532537.Invalid case" bus2="6175503.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037809500 units=km
+New "Line.RBT_1019081287" phases=4 bus1="1226351.1.2.3.4" bus2="6167107.1.2.3.4" linecode="RS_1-10-3_4" length=0.020792600 units=km
+New "Line.RBT_1019105878" phases=4 bus1="1532537.1.2.3.4" bus2="6175304.1.2.3.4" linecode="RS_1-10-3_4" length=0.037809500 units=km
+New "Line.RBT_1019117611" phases=Invalid case bus1="1532537.Invalid case" bus2="6179215.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.036880700 units=km
+New "Line.RBT_1019123236" phases=4 bus1="1463597.1.2.3.4" bus2="6181090.1.2.3.4" linecode="RS_1-10-3_4" length=0.028711400 units=km
+New "Line.RBT_1019099860" phases=Invalid case bus1="1582338.Invalid case" bus2="6173298.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.005770000 units=km
+New "Line.RBT_1019095465" phases=4 bus1="1343884.1.2.3.4" bus2="6171833.1.2.3.4" linecode="RS_1-10-3_4" length=0.013958500 units=km
+New "Line.RBT_1019095486" phases=4 bus1="1226351.1.2.3.4" bus2="6171840.1.2.3.4" linecode="RS_1-10-3_4" length=0.018238700 units=km
+New "Line.RBT_1019107417" phases=Invalid case bus1="1343884.Invalid case" bus2="6175817.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.006846600 units=km
+New "Line.RBT_1019124565" phases=4 bus1="1343884.1.2.3.4" bus2="6181533.1.2.3.4" linecode="RS_1-10-3_4" length=0.008649200 units=km
+New "Line.RBT_1019126074" phases=4 bus1="1343884.1.2.3.4" bus2="6182036.1.2.3.4" linecode="RS_1-10-3_4" length=0.007757600 units=km
+New "Line.RBT_1019132662" phases=4 bus1="1572104.1.2.3.4" bus2="6184232.1.2.3.4" linecode="RS_1-10-3_4" length=0.015853300 units=km
+New "Line.RBT_1019082718" phases=Invalid case bus1="1343884.Invalid case" bus2="6167584.Invalid case" linecode="RS_10_2_Invalid case" length=0.006846600 units=km
+New "Line.RBT_1019099647" phases=4 bus1="1255147.1.2.3.4" bus2="6173227.1.2.3.4" linecode="RS_1-10-3_4" length=0.066733400 units=km
+New "Line.RBT_1019107279" phases=2 bus1="1799983.1.4" bus2="6175771.1.4" linecode="RS_1-16-1_2" length=0.013591700 units=km
+New "Line.RBT_1019129638" phases=3 bus1="1358357.1.2.4" bus2="6183224.1.2.4" linecode="RS_10_2_3" length=0.019765300 units=km
+New "Line.RBT_1019102392" phases=Invalid case bus1="1532537.Invalid case" bus2="6174142.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037818200 units=km
+New "Line.RBT_1019110567" phases=Invalid case bus1="1324019.Invalid case" bus2="6176867.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.017532100 units=km
+New "Line.RBT_1019110147" phases=Invalid case bus1="1532537.Invalid case" bus2="6176727.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037809500 units=km
+New "Line.RBT_1019125705" phases=3 bus1="1233361.1.2.4" bus2="6181913.1.2.4" linecode="RS_10_2_3" length=0.011690400 units=km
+New "Line.RBT_1019115925" phases=Invalid case bus1="1455387.Invalid case" bus2="6178653.Invalid case" linecode="RS_10_2_Invalid case" length=0.018185900 units=km
+New "Line.RBT_1019121661" phases=4 bus1="1455387.1.2.3.4" bus2="6180565.1.2.3.4" linecode="RS_1-10-3_4" length=0.019891700 units=km
+New "Line.RBT_1019097628" phases=3 bus1="1343884.1.2.4" bus2="6172554.1.2.4" linecode="RS_10_2_3" length=0.009848000 units=km
+New "Line.RBT_1019113654" phases=4 bus1="1343884.1.2.3.4" bus2="6177896.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1019111134" phases=4 bus1="1455387.1.2.3.4" bus2="6177056.1.2.3.4" linecode="RS_1-10-3_4" length=0.019187200 units=km
+New "Line.RBT_1019119966" phases=4 bus1="1343884.1.2.3.4" bus2="6180000.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1019123122" phases=3 bus1="1463597.1.2.4" bus2="6181052.1.2.4" linecode="RS_10_2_3" length=0.025197700 units=km
+New "Line.RBT_1019128153" phases=Invalid case bus1="1343884.Invalid case" bus2="6182729.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.013958500 units=km
+New "Line.RBT_1019084110" phases=Invalid case bus1="1324019.Invalid case" bus2="6168048.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.017532100 units=km
+New "Line.RBT_1019096269" phases=Invalid case bus1="1343884.Invalid case" bus2="6172101.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009242900 units=km
+New "Line.RBT_1019097826" phases=3 bus1="1358357.1.2.4" bus2="6172620.1.2.4" linecode="RS_10_2_3" length=0.019765300 units=km
+New "Line.RBT_1019094178" phases=4 bus1="1455387.1.2.3.4" bus2="6171404.1.2.3.4" linecode="RS_1-10-3_4" length=0.018928900 units=km
+New "Line.RBT_1019100436" phases=Invalid case bus1="1455387.Invalid case" bus2="6173490.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.017765600 units=km
+New "Line.RBT_1019123452" phases=3 bus1="1463597.1.2.4" bus2="6181162.1.2.4" linecode="RS_10_2_3" length=0.024582600 units=km
+New "Line.RBT_1019114614" phases=Invalid case bus1="1343884.Invalid case" bus2="6178216.Invalid case" linecode="RS_10_2_Invalid case" length=0.009848000 units=km
+New "Line.RBT_1018985533" phases=Invalid case bus1="1582338.Invalid case" bus2="6135189.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.005770000 units=km
+New "Line.RBT_1018985569" phases=4 bus1="1532537.1.2.3.4" bus2="6135201.1.2.3.4" linecode="RS_1-10-3_4" length=0.037809500 units=km
+New "Line.RBT_1018969969" phases=4 bus1="1455387.1.2.3.4" bus2="6130001.1.2.3.4" linecode="RS_1-10-3_4" length=0.019613500 units=km
+New "Line.RBT_1018992613" phases=Invalid case bus1="1273069.Invalid case" bus2="6137549.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.016259700 units=km
+New "Line.RBT_1018988467" phases=4 bus1="1532537.1.2.3.4" bus2="6136167.1.2.3.4" linecode="RS_1-10-3_4" length=0.037818200 units=km
+New "Line.RBT_1018966696" phases=4 bus1="1358357.1.2.3.4" bus2="6128910.1.2.3.4" linecode="RS_1-10-3_4" length=0.019765300 units=km
+New "Line.RBT_1018981639" phases=4 bus1="1273069.1.2.3.4" bus2="6133891.1.2.3.4" linecode="RS_1-10-3_4" length=0.016259700 units=km
+New "Line.RBT_1018988932" phases=Invalid case bus1="1272831.Invalid case" bus2="6136322.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.020313400 units=km
+New "Line.RBT_1018969765" phases=Invalid case bus1="1255147.Invalid case" bus2="6129933.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.036699000 units=km
+New "Line.RBT_1018968448" phases=3 bus1="1455387.1.2.4" bus2="6129494.1.2.4" linecode="RS_1-10-3_3" length=0.017151400 units=km
+New "Line.RBT_1018974349" phases=4 bus1="1343884.1.2.3.4" bus2="6131461.1.2.3.4" linecode="RS_1-10-3_4" length=0.008792900 units=km
+New "Line.RBT_1018991854" phases=Invalid case bus1="1532537.Invalid case" bus2="6137296.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037818200 units=km
+New "Line.RBT_1018988545" phases=Invalid case bus1="1343884.Invalid case" bus2="6136193.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.009242900 units=km
+New "Line.RBT_1018990048" phases=Invalid case bus1="1455387.Invalid case" bus2="6136694.Invalid case" linecode="RS_10_2_Invalid case" length=0.019569400 units=km
+New "Line.RBT_1018997599" phases=4 bus1="1455387.1.2.3.4" bus2="6139211.1.2.3.4" linecode="RS_1-10-3_4" length=0.018438400 units=km
+New "Line.RBT_1018985239" phases=2 bus1="1272831.2.4" bus2="6135091.2.4" linecode="RS_1-16-1_2" length=0.030697500 units=km
+New "Line.RBT_1018970242" phases=4 bus1="1383062.1.2.3.4" bus2="6130092.1.2.3.4" linecode="RS_1-10-3_4" length=0.008396800 units=km
+New "Line.RBT_1018968100" phases=4 bus1="1532537.1.2.3.4" bus2="6129378.1.2.3.4" linecode="RS_1-10-3_4" length=0.037809500 units=km
+New "Line.RBT_1018968496" phases=4 bus1="1455387.1.2.3.4" bus2="6129510.1.2.3.4" linecode="RS_1-10-3_4" length=0.021058700 units=km
+New "Line.RBT_1018901788" phases=2 bus1="1422543.3.4" bus2="6107274.3.4" linecode="RS_1-16-1_2" length=0.006063700 units=km
+New "Line.RBT_1018965712" phases=Invalid case bus1="1343884.Invalid case" bus2="6128582.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.008792900 units=km
+New "Line.RBT_1018983619" phases=Invalid case bus1="1582338.Invalid case" bus2="6134551.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.012785200 units=km
+New "Line.RBT_1018987147" phases=4 bus1="1273069.1.2.3.4" bus2="6135727.1.2.3.4" linecode="RS_1-10-3_4" length=0.016259700 units=km
+New "Line.RBT_1018962811" phases=3 bus1="1343884.3.1.4" bus2="6127615.3.1.4" linecode="RS_10_2_3" length=0.006846600 units=km
+New "Line.RBT_1018967791" phases=Invalid case bus1="1532537.Invalid case" bus2="6129275.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037818200 units=km
+New "Line.RBT_1018982293" phases=4 bus1="1455387.1.2.3.4" bus2="6134109.1.2.3.4" linecode="RS_1-10-3_4" length=0.017696600 units=km
+New "Line.RBT_1018985845" phases=Invalid case bus1="1343884.Invalid case" bus2="6135293.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.013958500 units=km
+New "Line.RBT_1018992874" phases=Invalid case bus1="1532537.Invalid case" bus2="6137636.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.036880700 units=km
+New "Line.RBT_1019001352" phases=4 bus1="1343884.1.2.3.4" bus2="6140462.1.2.3.4" linecode="RS_1-10-3_4" length=0.008649200 units=km
+New "Line.RBT_1018965067" phases=4 bus1="1582338.1.2.3.4" bus2="6128367.1.2.3.4" linecode="RS_1-10-3_4" length=0.017599800 units=km
+New "Line.RBT_1018983250" phases=4 bus1="1217041.1.2.3.4" bus2="6134428.1.2.3.4" linecode="RS_1-10-3_4" length=0.008388000 units=km
+New "Line.RBT_1018985701" phases=Invalid case bus1="1343884.Invalid case" bus2="6135245.Invalid case" linecode="RS_10_2_Invalid case" length=0.008927400 units=km
+New "Line.RBT_1018901908" phases=4 bus1="1455387.1.2.3.4" bus2="6107314.1.2.3.4" linecode="RS_1-10-3_4" length=0.024728900 units=km
+New "Line.RBT_1018965565" phases=4 bus1="1383062.1.2.3.4" bus2="6128533.1.2.3.4" linecode="RS_1-10-3_4" length=0.008396800 units=km
+New "Line.RBT_1018986448" phases=Invalid case bus1="1532537.Invalid case" bus2="6135494.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.037818200 units=km
+New "Line.RBT_1018985146" phases=2 bus1="1799983.1.4" bus2="6135060.1.4" linecode="RS_1-16-1_2" length=0.013591700 units=km
+New "Line.RBT_1018963834" phases=4 bus1="1343884.1.2.3.4" bus2="6127956.1.2.3.4" linecode="RS_1-10-3_4" length=0.006846600 units=km
+New "Line.RBT_1018986838" phases=4 bus1="1343884.1.2.3.4" bus2="6135624.1.2.3.4" linecode="RS_1-10-3_4" length=0.009480600 units=km
+New "Line.RBT_1018980502" phases=Invalid case bus1="1471849.Invalid case" bus2="6133512.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.020766100 units=km
+New "Line.RBT_1016953917" phases=3 bus1="1243054.1.2.3" bus2="5687652.1.2.3" linecode="RS_1-10-3_3" length=0.021507300 units=km
+New "Line.RBT_1016960225" phases=3 bus1="1527905.1.2.3" bus2="5693960.1.2.3" linecode="RS_1-10-3_3" length=0.038255200 units=km
+New "Line.RBT_1017441278" phases=3 bus1="1463597.1.2.3" bus2="5925688.1.2.3" linecode="RS_10_1_3" length=0.025099000 units=km
+New "Line.RBT_1017441280" phases=3 bus1="1463597.1.2.3" bus2="5925689.1.2.3" linecode="RS_10_1_3" length=0.024666500 units=km
+New "Line.RBT_1017441282" phases=3 bus1="1463597.1.2.3" bus2="5925690.1.2.3" linecode="RS_10_1_3" length=0.027245100 units=km
+New "Line.RBT_1017441284" phases=3 bus1="1463597.1.2.3" bus2="5925691.1.2.3" linecode="RS_10_1_3" length=0.025127000 units=km
+New "Line.RBT_1017441286" phases=3 bus1="1463597.1.2.3" bus2="5925692.1.2.3" linecode="RS_10_1_3" length=0.024582600 units=km
+New "Line.RBT_1017441272" phases=3 bus1="1463597.1.2.3" bus2="5925685.1.2.3" linecode="RS_10_1_3" length=0.025871700 units=km
+New "Line.RBT_1016956207" phases=3 bus1="1262994.1.2.3" bus2="5689942.1.2.3" linecode="RS_1-10-3_3" length=0.026570900 units=km
+New "Line.RBT_1017441314" phases=3 bus1="1463597.1.2.3" bus2="5925706.1.2.3" linecode="RS_10_1_3" length=0.022132900 units=km
+New "Line.RBT_1017441316" phases=3 bus1="1463597.1.2.3" bus2="5925707.1.2.3" linecode="RS_10_1_3" length=0.023748300 units=km
+New "Line.RBT_1017441318" phases=3 bus1="1463597.1.2.3" bus2="5925708.1.2.3" linecode="RS_10_1_3" length=0.025851100 units=km
+New "Line.RBT_1017441320" phases=3 bus1="1463597.1.2.3" bus2="5925709.1.2.3" linecode="RS_10_1_3" length=0.024789200 units=km
+New "Line.RBT_1017441270" phases=3 bus1="1463597.1.2.3" bus2="5925684.1.2.3" linecode="RS_10_1_3" length=0.028737300 units=km
+New "Line.RBT_1017441274" phases=3 bus1="1463597.1.2.3" bus2="5925686.1.2.3" linecode="RS_10_1_3" length=0.025069300 units=km
+New "Line.RBT_1017441276" phases=3 bus1="1463597.1.2.3" bus2="5925687.1.2.3" linecode="RS_10_1_3" length=0.025929200 units=km
+New "Line.RBT_1017441322" phases=3 bus1="1463597.1.2.3" bus2="5925710.1.2.3" linecode="RS_10_1_3" length=0.024803500 units=km
+New "Line.RBT_1017443306" phases=3 bus1="1886674.1.2.3" bus2="5926702.1.2.3" linecode="RS_10_1_3" length=0.012148500 units=km
+New "Line.RBT_1016932343" phases=3 bus1="1457050.1.2.3" bus2="5666079.1.2.3" linecode="RS_1-10-3_3" length=0.005706200 units=km
+New "Line.RBT_1017441258" phases=3 bus1="1463597.1.2.3" bus2="5925678.1.2.3" linecode="RS_10_1_3" length=0.024448600 units=km
+New "Line.RBT_1017441260" phases=3 bus1="1463597.1.2.3" bus2="5925679.1.2.3" linecode="RS_10_1_3" length=0.021887600 units=km
+New "Line.RBT_1017441262" phases=3 bus1="1463597.1.2.3" bus2="5925680.1.2.3" linecode="RS_10_1_3" length=0.024066900 units=km
+New "Line.RBT_1017441264" phases=3 bus1="1463597.1.2.3" bus2="5925681.1.2.3" linecode="RS_10_1_3" length=0.022534000 units=km
+New "Line.RBT_1016954448" phases=3 bus1="1243054.1.2.3" bus2="5688183.1.2.3" linecode="RS_1-10-3_3" length=0.012558700 units=km
+New "Line.RBT_1017441288" phases=3 bus1="1463597.1.2.3" bus2="5925693.1.2.3" linecode="RS_10_1_3" length=0.022271800 units=km
+New "Line.RBT_1017441290" phases=3 bus1="1463597.1.2.3" bus2="5925694.1.2.3" linecode="RS_10_1_3" length=0.024981100 units=km
+New "Line.RBT_1017441292" phases=3 bus1="1463597.1.2.3" bus2="5925695.1.2.3" linecode="RS_10_1_3" length=0.024370100 units=km
+New "Line.RBT_1017441294" phases=3 bus1="1463597.1.2.3" bus2="5925696.1.2.3" linecode="RS_10_1_3" length=0.024557200 units=km
+New "Line.RBT_1017441266" phases=3 bus1="1463597.1.2.3" bus2="5925682.1.2.3" linecode="RS_10_1_3" length=0.023059600 units=km
+New "Line.RBT_1017441340" phases=3 bus1="1463597.1.2.3" bus2="5925719.1.2.3" linecode="RS_10_1_3" length=0.023818000 units=km
+New "Line.RBT_1017441342" phases=3 bus1="1463597.1.2.3" bus2="5925720.1.2.3" linecode="RS_10_1_3" length=0.023085800 units=km
+New "Line.RBT_1017441344" phases=3 bus1="1463597.1.2.3" bus2="5925721.1.2.3" linecode="RS_10_1_3" length=0.024773900 units=km
+New "Line.RBT_1017441346" phases=3 bus1="1463597.1.2.3" bus2="5925722.1.2.3" linecode="RS_10_1_3" length=0.024146000 units=km
+New "Line.RBT_1017441348" phases=3 bus1="1463597.1.2.3" bus2="5925723.1.2.3" linecode="RS_10_1_3" length=0.025030400 units=km
+New "Line.RBT_1017441306" phases=3 bus1="1463597.1.2.3" bus2="5925702.1.2.3" linecode="RS_10_1_3" length=0.025996700 units=km
+New "Line.RBT_1017441308" phases=3 bus1="1463597.1.2.3" bus2="5925703.1.2.3" linecode="RS_10_1_3" length=0.024566800 units=km
+New "Line.RBT_1017441310" phases=3 bus1="1463597.1.2.3" bus2="5925704.1.2.3" linecode="RS_10_1_3" length=0.022942200 units=km
+New "Line.RBT_1017441312" phases=3 bus1="1463597.1.2.3" bus2="5925705.1.2.3" linecode="RS_10_1_3" length=0.023808700 units=km
+New "Line.RBT_1017441268" phases=3 bus1="1463597.1.2.3" bus2="5925683.1.2.3" linecode="RS_10_1_3" length=0.022158500 units=km
+New "Line.RBT_1017441332" phases=3 bus1="1463597.1.2.3" bus2="5925715.1.2.3" linecode="RS_10_1_3" length=0.023446800 units=km
+New "Line.RBT_1017441334" phases=3 bus1="1463597.1.2.3" bus2="5925716.1.2.3" linecode="RS_10_1_3" length=0.025095400 units=km
+New "Line.RBT_1017441336" phases=3 bus1="1463597.1.2.3" bus2="5925717.1.2.3" linecode="RS_10_1_3" length=0.023845400 units=km
+New "Line.RBT_1017441338" phases=3 bus1="1463597.1.2.3" bus2="5925718.1.2.3" linecode="RS_10_1_3" length=0.025083200 units=km
+New "Line.RBT_1017441324" phases=3 bus1="1463597.1.2.3" bus2="5925711.1.2.3" linecode="RS_10_1_3" length=0.026522500 units=km
+New "Line.RBT_1017441326" phases=3 bus1="1463597.1.2.3" bus2="5925712.1.2.3" linecode="RS_10_1_3" length=0.024547200 units=km
+New "Line.RBT_1017441328" phases=3 bus1="1463597.1.2.3" bus2="5925713.1.2.3" linecode="RS_10_1_3" length=0.025574200 units=km
+New "Line.RBT_1016961312" phases=3 bus1="1243054.1.2.3" bus2="5695047.1.2.3" linecode="RS_1-10-3_3" length=0.011248900 units=km
+New "Line.RBT_1017443316" phases=3 bus1="1536774.1.2.3" bus2="5926707.1.2.3" linecode="RS_10_1_3" length=0.018522100 units=km
+New "Line.RBT_1017441330" phases=3 bus1="1463597.1.2.3" bus2="5925714.1.2.3" linecode="RS_10_1_3" length=0.023938900 units=km
+New "Line.RBT_1017441296" phases=3 bus1="1463597.1.2.3" bus2="5925697.1.2.3" linecode="RS_10_1_3" length=0.025817000 units=km
+New "Line.RBT_1017441298" phases=3 bus1="1463597.1.2.3" bus2="5925698.1.2.3" linecode="RS_10_1_3" length=0.025197700 units=km
+New "Line.RBT_1017441300" phases=3 bus1="1463597.1.2.3" bus2="5925699.1.2.3" linecode="RS_10_1_3" length=0.025401400 units=km
+New "Line.RBT_1017441302" phases=3 bus1="1463597.1.2.3" bus2="5925700.1.2.3" linecode="RS_10_1_3" length=0.022108900 units=km
+New "Line.RBT_1017441304" phases=3 bus1="1463597.1.2.3" bus2="5925701.1.2.3" linecode="RS_10_1_3" length=0.023049500 units=km
+New "Line.RBT_1017327461" phases=3 bus1="1217041.1.2.3" bus2="5868812.1.2.3" linecode="RS_10_1_3" length=0.008388000 units=km
+New "Line.RBT_1016976832" phases=3 bus1="1243054.1.2.3" bus2="5710561.1.2.3" linecode="RS_1-10-3_3" length=0.020034000 units=km
+New "Line.RBT_1016955349" phases=3 bus1="1243054.1.2.3" bus2="5689084.1.2.3" linecode="RS_1-16-1_3" length=0.012844100 units=km
+New "Line.RBT_1019130073" phases=4 bus1="1504104.1.2.3.4" bus2="6183369.1.2.3.4" linecode="RS_1-10-3_4" length=0.010438700 units=km
+New "Line.RBT_1017370925" phases=3 bus1="1343390.1.2.3" bus2="5890544.1.2.3" linecode="RS_10_1_3" length=0.004912300 units=km
+New "Line.RBT_1017370927" phases=3 bus1="1343390.1.2.3" bus2="5890545.1.2.3" linecode="RS_10_1_3" length=0.020350800 units=km
+New "Line.RBT_1017441426" phases=3 bus1="1463597.1.2.3" bus2="5925762.1.2.3" linecode="RS_10_1_3" length=0.024949800 units=km
+New "Line.RBT_1017441428" phases=4 bus1="1463597.1.2.3.4" bus2="5925763.1.2.3.4" linecode="RS_10_1_4" length=0.024687200 units=km
+New "Line.RBT_1017441430" phases=3 bus1="1463597.1.2.3" bus2="5925764.1.2.3" linecode="RS_10_1_3" length=0.025781900 units=km
+New "Line.RBT_1017441432" phases=3 bus1="1463597.1.2.3" bus2="5925765.1.2.3" linecode="RS_10_1_3" length=0.025369600 units=km
+New "Line.RBT_1019132371" phases=4 bus1="1532537.1.2.3.4" bus2="6184135.1.2.3.4" linecode="RS_1-10-3_4" length=0.037818200 units=km
+New "Line.RBT_1019130586" phases=4 bus1="1455387.1.2.3.4" bus2="6183540.1.2.3.4" linecode="RS_1-10-3_4" length=0.021058700 units=km
+New "Line.RBT_1019134786" phases=Invalid case bus1="1358357.Invalid case" bus2="6184940.Invalid case" linecode="RS_1-10-3_Invalid case" length=0.019765300 units=km
+New "Line.RBT_1017441434" phases=3 bus1="1463597.1.2.3" bus2="5925766.1.2.3" linecode="RS_10_1_3" length=0.022017300 units=km
+New "Line.RBT_1017441436" phases=3 bus1="1463597.1.2.3" bus2="5925767.1.2.3" linecode="RS_10_1_3" length=0.025103000 units=km
+New "Line.RBT_1017441438" phases=3 bus1="1463597.1.2.3" bus2="5925768.1.2.3" linecode="RS_10_1_3" length=0.024964900 units=km
+New "Line.RBT_1017441440" phases=3 bus1="1463597.1.2.3" bus2="5925769.1.2.3" linecode="RS_10_1_3" length=0.023433500 units=km
+New "Line.RBT_1017411402" phases=3 bus1="1649537.1.2.3" bus2="5910750.1.2.3" linecode="RS_10_1_3" length=0.010284900 units=km
+New "Line.RBT_1017441442" phases=3 bus1="1463597.1.2.3" bus2="5925770.1.2.3" linecode="RS_10_1_3" length=0.026455000 units=km
+New "Line.RBT_1017441444" phases=3 bus1="1463597.1.2.3" bus2="5925771.1.2.3" linecode="RS_10_1_3" length=0.021543400 units=km
+New "Line.RBT_1017441446" phases=3 bus1="1463597.1.2.3" bus2="5925772.1.2.3" linecode="RS_10_1_3" length=0.024148000 units=km
+New "Line.RBT_1017441448" phases=3 bus1="1463597.1.2.3" bus2="5925773.1.2.3" linecode="RS_10_1_3" length=0.022156900 units=km
+New "Line.RBT_1019130037" phases=Invalid case bus1="1226351.Invalid case" bus2="6183357.Invalid case" linecode="RS_10_2_Invalid case" length=0.018223000 units=km
+New "Line.RBT_1017246793" phases=3 bus1="1527905.1.2.3" bus2="5828478.1.2.3" linecode="RS_10_1_3" length=0.010464400 units=km
+New "Line.RBT_1017281927" phases=3 bus1="1633934.1.2.3" bus2="5846045.1.2.3" linecode="RS_10_1_3" length=0.009783100 units=km
+New "Line.RBT_1017248391" phases=3 bus1="1370002.1.2.3" bus2="5829277.1.2.3" linecode="RS_10_1_3" length=0.031246300 units=km
+New "Line.RBT_1017278245" phases=3 bus1="1637991.1.2.3" bus2="5844204.1.2.3" linecode="RS_10_1_3" length=0.013093300 units=km
+New "Line.RBT_1017311501" phases=3 bus1="1229952.1.2.3" bus2="5860832.1.2.3" linecode="RS_10_1_3" length=0.022620900 units=km
+New "Line.RBT_1016980786" phases=3 bus1="1514693.1.2.3" bus2="5714515.1.2.3" linecode="RS_1-10-3_3" length=0.003958500 units=km
+New "Line.RBT_1016986519" phases=3 bus1="1368702.1.2.3" bus2="5720248.1.2.3" linecode="RS_1-10-3_3" length=0.001897500 units=km
+New "Line.RBT_1016982768" phases=3 bus1="1243054.1.2.3" bus2="5716497.1.2.3" linecode="RS_1-10-3_3" length=0.019401700 units=km
+New "Line.RBT_1017446456" phases=3 bus1="1582338.1.2.3" bus2="5928277.1.2.3" linecode="RS_10_1_3" length=0.005126500 units=km
+New "Line.RBT_1017446458" phases=3 bus1="1582338.1.2.3" bus2="5928278.1.2.3" linecode="RS_10_1_3" length=0.005568100 units=km
+New "Line.RBT_1017446460" phases=3 bus1="1582338.1.2.3" bus2="5928279.1.2.3" linecode="RS_10_1_3" length=0.005182600 units=km
+New "Line.RBT_1017446462" phases=3 bus1="1582338.1.2.3" bus2="5928280.1.2.3" linecode="RS_10_1_3" length=0.009497300 units=km
+New "Line.RBT_1017446464" phases=3 bus1="1582338.1.2.3" bus2="5928281.1.2.3" linecode="RS_10_1_3" length=0.006001000 units=km
+New "Line.RBT_1017446466" phases=3 bus1="1582338.1.2.3" bus2="5928282.1.2.3" linecode="RS_10_1_3" length=0.005077000 units=km
+New "Line.RBT_1017446404" phases=3 bus1="1582338.1.2.3" bus2="5928251.1.2.3" linecode="RS_10_1_3" length=0.005909500 units=km
+New "Line.RBT_1017328249" phases=3 bus1="1218511.1.2.3" bus2="5869206.1.2.3" linecode="RS_10_1_3" length=0.026511300 units=km
+New "Line.RBT_1017328251" phases=3 bus1="1504104.1.2.3" bus2="5869207.1.2.3" linecode="RS_10_1_3" length=0.010438700 units=km
+New "Line.RBT_1017446406" phases=3 bus1="1582338.1.2.3" bus2="5928252.1.2.3" linecode="RS_10_1_3" length=0.005493300 units=km
+New "Line.RBT_1017446408" phases=3 bus1="1582338.1.2.3" bus2="5928253.1.2.3" linecode="RS_10_1_3" length=0.006823500 units=km
+New "Line.RBT_1017446410" phases=3 bus1="1582338.1.2.3" bus2="5928254.1.2.3" linecode="RS_10_1_3" length=0.005667600 units=km
+New "Line.RBT_1017446412" phases=3 bus1="1582338.1.2.3" bus2="5928255.1.2.3" linecode="RS_10_1_3" length=0.005572900 units=km
+New "Line.RBT_1017446416" phases=3 bus1="1582338.1.2.3" bus2="5928257.1.2.3" linecode="RS_10_1_3" length=0.008072900 units=km
+New "Line.RBT_1017446418" phases=3 bus1="1582338.1.2.3" bus2="5928258.1.2.3" linecode="RS_10_1_3" length=0.007930900 units=km
+New "Line.RBT_1017446420" phases=3 bus1="1582338.1.2.3" bus2="5928259.1.2.3" linecode="RS_10_1_3" length=0.005770000 units=km
+New "Line.RBT_1017446422" phases=3 bus1="1582338.1.2.3" bus2="5928260.1.2.3" linecode="RS_10_1_3" length=0.012785200 units=km
+New "Line.RBT_1017446424" phases=3 bus1="1582338.1.2.3" bus2="5928261.1.2.3" linecode="RS_10_1_3" length=0.006360300 units=km
+New "Line.RBT_1017446426" phases=3 bus1="1582338.1.2.3" bus2="5928262.1.2.3" linecode="RS_10_1_3" length=0.007901400 units=km
+New "Line.RBT_1017446428" phases=3 bus1="1582338.1.2.3" bus2="5928263.1.2.3" linecode="RS_10_1_3" length=0.006195100 units=km
+New "Line.RBT_1017446430" phases=3 bus1="1582338.1.2.3" bus2="5928264.1.2.3" linecode="RS_10_1_3" length=0.006499500 units=km
+New "Line.RBT_1017446432" phases=3 bus1="1582338.1.2.3" bus2="5928265.1.2.3" linecode="RS_10_1_3" length=0.005485900 units=km
+New "Line.RBT_1017446434" phases=3 bus1="1582338.1.2.3" bus2="5928266.1.2.3" linecode="RS_10_1_3" length=0.007795700 units=km
+New "Line.RBT_1017446436" phases=3 bus1="1582338.1.2.3" bus2="5928267.1.2.3" linecode="RS_10_1_3" length=0.005732100 units=km
+New "Line.RBT_1017446440" phases=3 bus1="1582338.1.2.3" bus2="5928269.1.2.3" linecode="RS_10_1_3" length=0.006645700 units=km
+New "Line.RBT_1017446442" phases=3 bus1="1582338.1.2.3" bus2="5928270.1.2.3" linecode="RS_10_1_3" length=0.005175400 units=km
+New "Line.RBT_1017446444" phases=3 bus1="1582338.1.2.3" bus2="5928271.1.2.3" linecode="RS_10_1_3" length=0.006115400 units=km
+New "Line.RBT_1017446446" phases=3 bus1="1582338.1.2.3" bus2="5928272.1.2.3" linecode="RS_10_1_3" length=0.015998300 units=km
+New "Line.RBT_1017446448" phases=3 bus1="1582338.1.2.3" bus2="5928273.1.2.3" linecode="RS_10_1_3" length=0.014859600 units=km
+New "Line.RBT_1017446450" phases=3 bus1="1582338.1.2.3" bus2="5928274.1.2.3" linecode="RS_10_1_3" length=0.005539800 units=km
+New "Line.RBT_1017446452" phases=3 bus1="1582338.1.2.3" bus2="5928275.1.2.3" linecode="RS_10_1_3" length=0.007440200 units=km
+New "Line.RBT_1017446454" phases=3 bus1="1582338.1.2.3" bus2="5928276.1.2.3" linecode="RS_10_1_3" length=0.007590300 units=km
+New "Line.RBT_1017383853" phases=3 bus1="1491182.1.2.3" bus2="5897008.1.2.3" linecode="RS_10_1_3" length=0.012052500 units=km
+New "Line.RBT_1017388413" phases=3 bus1="5941086.1.2.3" bus2="5899288.1.2.3" linecode="RS_10_1_3" length=0.008945400 units=km
+New "Line.RBT_1017328969" phases=3 bus1="1228501.1.2.3" bus2="5869566.1.2.3" linecode="RS_10_1_3" length=0.007420800 units=km
+New "Line.RBT_1019387699" phases=4 bus1="1823757.1.2.3.4" bus2="6293643.1.2.3.4" linecode="RS_1-10-3_4" length=0.038675000 units=km
+New "Line.RBT_1017264641" phases=3 bus1="1382399.1.2.3" bus2="5837402.1.2.3" linecode="RS_10_1_3" length=0.015271000 units=km
+New "Line.RBT_1017360087" phases=3 bus1="1319261.1.2.3" bus2="5885125.1.2.3" linecode="RS_10_1_3" length=0.010011600 units=km
+New "Line.RBT_1017255777" phases=3 bus1="1228713.1.2.3" bus2="5832970.1.2.3" linecode="RS_10_1_3" length=0.019503500 units=km
+New "Line.RBT_1017255779" phases=3 bus1="1228713.1.2.3" bus2="5832971.1.2.3" linecode="RS_10_1_3" length=0.022798500 units=km
+New "Line.RBT_1017255781" phases=3 bus1="1228713.1.2.3" bus2="5832972.1.2.3" linecode="RS_10_1_3" length=0.021615900 units=km
+New "Line.RBT_1017255783" phases=3 bus1="1228713.1.2.3" bus2="5832973.1.2.3" linecode="RS_10_1_3" length=0.021621000 units=km
+New "Line.RBT_1017255785" phases=3 bus1="1228713.1.2.3" bus2="5832974.1.2.3" linecode="RS_10_1_3" length=0.019013600 units=km
+New "Line.RBT_1017255787" phases=3 bus1="1228713.1.2.3" bus2="5832975.1.2.3" linecode="RS_10_1_3" length=0.019894300 units=km
+New "Line.RBT_1017264685" phases=3 bus1="1375895.1.2.3" bus2="5837424.1.2.3" linecode="RS_10_1_3" length=0.002195300 units=km
+New "Line.RBT_1017264689" phases=3 bus1="1495745.1.2.3" bus2="5837426.1.2.3" linecode="RS_10_1_3" length=0.005868300 units=km
+New "Line.RBT_1017358557" phases=3 bus1="1825143.1.2.3" bus2="5884360.1.2.3" linecode="RS_10_1_3" length=0.012054900 units=km
+New "Line.RBT_1017264695" phases=3 bus1="1304664.1.2.3" bus2="5837429.1.2.3" linecode="RS_10_1_3" length=0.020787700 units=km
+New "Line.RBT_1017385195" phases=3 bus1="1226351.1.2.3" bus2="5897679.1.2.3" linecode="RS_10_1_3" length=0.021597100 units=km
+New "Line.RBT_1017385197" phases=3 bus1="1226351.1.2.3" bus2="5897680.1.2.3" linecode="RS_10_1_3" length=0.018238700 units=km
+New "Line.RBT_1017385201" phases=3 bus1="1226351.1.2.3" bus2="5897682.1.2.3" linecode="RS_10_1_3" length=0.017918300 units=km
+New "Line.RBT_1017385203" phases=3 bus1="1226351.1.2.3" bus2="5897683.1.2.3" linecode="RS_10_1_3" length=0.020792600 units=km

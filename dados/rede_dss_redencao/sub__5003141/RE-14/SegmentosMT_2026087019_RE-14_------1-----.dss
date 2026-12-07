@@ -1,6 +1,0 @@
-New "Line.SMT_1002957926" phases=3 bus1="6447704.1.2.3" bus2="1JLHWAPKHF-L58X6F0HM.1.2.3" linecode="T_1040_3_3" length=0.052995000 units=km
-New "Line.SMT_1019543331" phases=3 bus1="6363677.1.2.3" bus2="ZF1MP0UEUWNK599P5I03.1.2.3" linecode="SE_477_3_3" length=0.003074400 units=km
-New "Line.SMT_1019543319" phases=3 bus1="6363674.1.2.3" bus2="ZF1MP0UEUWNK599P5I03.1.2.3" linecode="SE_477_3_3" length=0.002935700 units=km
-New "Line.SMT_1019543314" phases=3 bus1="6363672.1.2.3" bus2="0PRHU-BK08G5BXSYRLR8.1.2.3" linecode="SE_477_3_3" length=0.002956900 units=km
-New "Line.SMT_1003157010" phases=3 bus1="5732545.1.2.3" bus2="1JLHWAPKHF-L58X6F0HM.1.2.3" linecode="T_1040_3_3" length=0.019611800 units=km
-New "Line.SMT_1019461328" phases=3 bus1="6329450.1.2.3" bus2="1JLHWAPKHF-L58X6F0HM.1.2.3" linecode="T_30_3_3" length=0.002191700 units=km

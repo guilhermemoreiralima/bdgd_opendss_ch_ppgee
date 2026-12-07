@@ -1,0 +1,11 @@
+New "LoadShape.default_pv_daily_mt" npts=24 interval=1 
+~ mult = [0 0 0 0 0 0 0.1 0.2 0.3 0.5 0.8 0.9 1.0 1.0 0.99 0.9 0.7 0.4 0.1 0 0 0 0 0] 
+New "LoadShape.default_daily" npts=24 interval=1 
+~ mult = [0 0 0 0 0 0 0.1 0.2 0.3 0.5 0.8 0.9 1.0 1.0 0.99 0.9 0.7 0.4 0.1 0 0 0 0 0] 
+
+New "generator.GD.AM.000.595.543" phases=3 bus1=2976235.1.2.3.4 basefreq=60 conn=Delta kv=13.8 pf=0.92 kw=342.1 daily=default_pv_daily_mt 
+
+New "generator.GD.AM.001.994.593" phases=3 bus1=6251806.1.2.3.4 basefreq=60 conn=Delta kv=13.8 pf=0.92 kw=541.2 daily=default_pv_daily_mt 
+
+New "generator.GD.AM.001.935.688" phases=3 bus1=6239318.1.2.3.4 basefreq=60 conn=Delta kv=13.8 pf=0.92 kw=137.5 daily=default_pv_daily_mt 
+

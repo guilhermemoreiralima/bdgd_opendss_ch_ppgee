@@ -1,0 +1,12 @@
+New "Transformer.REG_RT00038A" phases=1 windings=2 buses=["6099321.1" "6099320.1"] conns=[Wye Wye ] kvs=[nan nan] kvas=[250 250] xhl=3.25 %loadloss=0.464 %noloadloss=0.208
+New "Regcontrol.REG_RT00038A" transformer="REG_RT00038A" winding=2 vreg=102.0 band=2 ptratio=nan 
+New "Reactor.TRF_RT00038A_P" phases=1 bus1="6099320.4" R=15 X=0 basefreq=60 
+New "Reactor.TRF_RT00038A_S" phases=1 bus1="6099321.4" R=15 X=0 basefreq=60
+New "Transformer.REG_RT00039A" phases=1 windings=2 buses=["6099323.2" "6099322.2"] conns=[Wye Wye ] kvs=[nan nan] kvas=[250 250] xhl=3.25 %loadloss=0.464 %noloadloss=0.208
+New "Regcontrol.REG_RT00039A" transformer="REG_RT00039A" winding=2 vreg=102.0 band=2 ptratio=nan 
+New "Reactor.TRF_RT00039A_P" phases=1 bus1="6099322.4" R=15 X=0 basefreq=60 
+New "Reactor.TRF_RT00039A_S" phases=1 bus1="6099323.4" R=15 X=0 basefreq=60
+New "Transformer.REG_RT00007A" phases=1 windings=2 buses=["6099325.3" "6099324.3"] conns=[Wye Wye ] kvs=[nan nan] kvas=[250 250] xhl=3.25 %loadloss=0.464 %noloadloss=0.208
+New "Regcontrol.REG_RT00007A" transformer="REG_RT00007A" winding=2 vreg=102.0 band=2 ptratio=nan 
+New "Reactor.TRF_RT00007A_P" phases=1 bus1="6099324.4" R=15 X=0 basefreq=60 
+New "Reactor.TRF_RT00007A_S" phases=1 bus1="6099325.4" R=15 X=0 basefreq=60
