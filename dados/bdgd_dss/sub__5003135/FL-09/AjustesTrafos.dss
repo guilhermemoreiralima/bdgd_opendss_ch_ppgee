@@ -1,0 +1,10 @@
+! Redimensionamento de trafos MT/BT com carregamento > 100% no pico do QSTS (DU09)
+! Regra: menor potencia padronizada que atende o pico. Gerado por dimensionar_trafos.py
+Edit "Transformer.trf_1002501369a" kVAs=[300.0 300.0]   ! 75.0 -> 300.0 kVA (pico 230.2 kVA)
+Edit "Transformer.trf_1002439099a" kVAs=[112.5 112.5]   ! 45.0 -> 112.5 kVA (pico 94.6 kVA)
+Edit "Transformer.trf_1002439090a" kVAs=[225.0 225.0]   ! 112.5 -> 225.0 kVA (pico 175.7 kVA)
+Edit "Transformer.trf_1002501372a" kVAs=[150.0 150.0]   ! 75.0 -> 150.0 kVA (pico 112.6 kVA)
+Edit "Transformer.trf_1002502430a" kVAs=[112.5 112.5]   ! 75.0 -> 112.5 kVA (pico 85.6 kVA)
+Edit "Transformer.trf_1002502448a" kVAs=[225.0 225.0]   ! 150.0 -> 225.0 kVA (pico 171.0 kVA)
+Edit "Transformer.trf_1002481256a" kVAs=[112.5 112.5]   ! 75.0 -> 112.5 kVA (pico 83.2 kVA)
+Edit "Transformer.trf_1020436621a" kVAs=[112.5 112.5]   ! 75.0 -> 112.5 kVA (pico 82.3 kVA)

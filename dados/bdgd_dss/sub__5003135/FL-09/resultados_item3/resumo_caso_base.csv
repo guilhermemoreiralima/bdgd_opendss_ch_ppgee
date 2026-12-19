@@ -1,0 +1,13 @@
+grandeza;valor
+Passos convergidos;96 de 96
+P máxima na SE (P_pico);4722.2 kW (bloco 21:30–22:30)
+P mínima na SE;2515.7 kW (bloco 08:45–09:15)
+Fator de carga diário;0.727
+Energia na SE;82392 kWh
+Perdas técnicas (MT + trafos);3174 kWh (3.85 %)
+Tensão MT;0.9644 a 1.0200 pu
+Tensão BT (secundários);0.9184 a 1.0389 pu
+Carregamento máx. de trecho de MT;72.0 %
+Carregamento máx. de trafo;96.0 %
+Comutações de tap;0 (alimentador sem reguladores)
+Passos com violação C1/C2/C3;0/0/0
